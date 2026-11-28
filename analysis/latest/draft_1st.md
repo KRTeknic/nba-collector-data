@@ -1,9 +1,9 @@
 [SNAPSHOT_SOURCE]
 {
   "verified_at": {
-    "verified_at_utc": "2026-11-28T04:39:44.697305+00:00",
-    "verified_at_et": "2026-11-27T23:39:44.697305-05:00",
-    "verified_at_kst": "2026-11-28T13:39:44.697305+09:00"
+    "verified_at_utc": "2026-11-28T20:48:14.286896+00:00",
+    "verified_at_et": "2026-11-28T15:48:14.286896-05:00",
+    "verified_at_kst": "2026-11-29T05:48:14.286896+09:00"
   },
   "source_urls": {
     "manifest.json": "https://raw.githubusercontent.com/KRTeknic/nba-collector-data/main/latest/manifest.json",
