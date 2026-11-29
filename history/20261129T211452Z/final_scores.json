@@ -1,0 +1,96 @@
+{
+  "source": "ESPN_SCOREBOARD.final_only",
+  "as_of_utc": "2026-11-29T21:14:53.124228+00:00",
+  "as_of_et": "2026-11-29T16:14:53.124228-05:00",
+  "as_of_kst": "2026-11-30T06:14:53.124228+09:00",
+  "rows": [
+    {
+      "event_id": "401909326",
+      "start_utc": "2026-11-28T00:00Z",
+      "home": "NY",
+      "away": "MIA",
+      "home_score": "105",
+      "away_score": "108"
+    },
+    {
+      "event_id": "401909327",
+      "start_utc": "2026-11-28T00:30Z",
+      "home": "DET",
+      "away": "MIL",
+      "home_score": "113",
+      "away_score": "98"
+    },
+    {
+      "event_id": "401909328",
+      "start_utc": "2026-11-28T00:30Z",
+      "home": "IND",
+      "away": "PHI",
+      "home_score": "87",
+      "away_score": "111"
+    },
+    {
+      "event_id": "401909329",
+      "start_utc": "2026-11-28T00:30Z",
+      "home": "TOR",
+      "away": "BKN",
+      "home_score": "124",
+      "away_score": "100"
+    },
+    {
+      "event_id": "401909330",
+      "start_utc": "2026-11-28T01:00Z",
+      "home": "BOS",
+      "away": "ATL",
+      "home_score": "86",
+      "away_score": "87"
+    },
+    {
+      "event_id": "401909331",
+      "start_utc": "2026-11-28T01:30Z",
+      "home": "MIN",
+      "away": "MEM",
+      "home_score": "109",
+      "away_score": "114"
+    },
+    {
+      "event_id": "401909332",
+      "start_utc": "2026-11-28T02:00Z",
+      "home": "PHX",
+      "away": "DAL",
+      "home_score": "109",
+      "away_score": "113"
+    },
+    {
+      "event_id": "401909333",
+      "start_utc": "2026-11-28T02:30Z",
+      "home": "SA",
+      "away": "LAL",
+      "home_score": "99",
+      "away_score": "96"
+    },
+    {
+      "event_id": "401909334",
+      "start_utc": "2026-11-28T02:30Z",
+      "home": "UTAH",
+      "away": "DEN",
+      "home_score": "107",
+      "away_score": "120"
+    },
+    {
+      "event_id": "401909335",
+      "start_utc": "2026-11-28T02:30Z",
+      "home": "LAC",
+      "away": "NO",
+      "home_score": "104",
+      "away_score": "105"
+    },
+    {
+      "event_id": "401909336",
+      "start_utc": "2026-11-28T02:30Z",
+      "home": "POR",
+      "away": "GS",
+      "home_score": "116",
+      "away_score": "94"
+    }
+  ]
+}
