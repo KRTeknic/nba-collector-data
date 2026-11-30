@@ -1,0 +1,78 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-11-30T04:06:45.602986+00:00",
+  "as_of_et": "2026-11-29T23:06:45.602986-05:00",
+  "as_of_kst": "2026-11-30T13:06:45.602986+09:00",
+  "rows": [
+    {
+      "game": "L.A. Lakers @ Memphis",
+      "crew_chief": "Mark Lindsay (#29)",
+      "referee": "Nate Green (#41)",
+      "umpire": "Michael Smith (#38)",
+      "alternate": ""
+    },
+    {
+      "game": "Boston @ San Antonio",
+      "crew_chief": "Josh Tiven (#58)",
+      "referee": "Ashley Moyer-Gleich (#13)",
+      "umpire": "JD Ralls (#80)",
+      "alternate": ""
+    },
+    {
+      "game": "Phoenix @ Utah",
+      "crew_chief": "James Williams (#60)",
+      "referee": "Natalie Sago (#9)",
+      "umpire": "Matt Kallio (#53)",
+      "alternate": ""
+    },
+    {
+      "game": "Miami @ Cleveland",
+      "crew_chief": "Tyler Ford (#39)",
+      "referee": "Eric Dalen (#37)",
+      "umpire": "Robert Hussey (#85)",
+      "alternate": ""
+    },
+    {
+      "game": "Orlando @ Detroit",
+      "crew_chief": "Tre Maddox (#23)",
+      "referee": "Marat Kogut (#32)",
+      "umpire": "Brandon Schwab (#49)",
+      "alternate": ""
+    },
+    {
+      "game": "Atlanta @ New York",
+      "crew_chief": "Zach Zarba (#15)",
+      "referee": "Brent Barnaky (#36)",
+      "umpire": "Brett Nansel (#44)",
+      "alternate": ""
+    },
+    {
+      "game": "Denver @ Toronto",
+      "crew_chief": "Scott Foster (#48)",
+      "referee": "Gediminas Petraitis (#50)",
+      "umpire": "Nate Cearley (#84)",
+      "alternate": ""
+    },
+    {
+      "game": "New Orleans @ Portland",
+      "crew_chief": "Karl Lane (#77)",
+      "referee": "Bill Kennedy (#55)",
+      "umpire": "JT Orr (#72)",
+      "alternate": ""
+    },
+    {
+      "game": "LA Clippers @ Golden State",
+      "crew_chief": "Kevin Scott (#24)",
+      "referee": "John Butler (#30)",
+      "umpire": "Pat O'Connell (#90)",
+      "alternate": ""
+    },
+    {
+      "game": "Minnesota @ Sacramento",
+      "crew_chief": "Curtis Blair (#74)",
+      "referee": "Kevin Cutler (#34)",
+      "umpire": "Jenna Schroeder (#20)",
+      "alternate": ""
+    }
+  ]
+}
