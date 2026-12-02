@@ -1,80 +1,8 @@
 {
   "source": "ESPN_SCOREBOARD.odds",
-  "as_of_utc": "2026-12-01T11:41:08.617636+00:00",
-  "as_of_et": "2026-12-01T06:41:08.617636-05:00",
-  "as_of_kst": "2026-12-01T20:41:08.617636+09:00",
-  "rows": [
-    {
-      "event_id": "401910068",
-      "start_utc": "2026-12-02T00:00Z",
-      "home": "CLE",
-      "away": "IND",
-      "details": "CLE -3.5",
-      "total": 237.5,
-      "provider": "Draft Kings"
-    },
-    {
-      "event_id": "401910069",
-      "start_utc": "2026-12-02T00:00Z",
-      "home": "PHI",
-      "away": "MEM",
-      "details": "PHI -5.5",
-      "total": 226.5,
-      "provider": "Draft Kings"
-    },
-    {
-      "event_id": "401910070",
-      "start_utc": "2026-12-02T00:30Z",
-      "home": "MIA",
-      "away": "ATL",
-      "details": "MIA -1.5",
-      "total": 235.5,
-      "provider": "Draft Kings"
-    },
-    {
-      "event_id": "401910071",
-      "start_utc": "2026-12-02T01:00Z",
-      "home": "CHI",
-      "away": "NY",
-      "details": "NY -8.5",
-      "total": 221.5,
-      "provider": "Draft Kings"
-    },
-    {
-      "event_id": "401910072",
-      "start_utc": "2026-12-02T01:30Z",
-      "home": "HOU",
-      "away": "TOR",
-      "details": "HOU -6.5",
-      "total": 217.5,
-      "provider": "Draft Kings"
-    },
-    {
-      "event_id": "401910073",
-      "start_utc": "2026-12-02T02:00Z",
-      "home": "PHX",
-      "away": "LAC",
-      "details": "PHX -6.5",
-      "total": 222.5,
-      "provider": "Draft Kings"
-    },
-    {
-      "event_id": "401910075",
-      "start_utc": "2026-12-02T03:00Z",
-      "home": "GS",
-      "away": "UTAH",
-      "details": "GS -3.5",
-      "total": 215.5,
-      "provider": "Draft Kings"
-    },
-    {
-      "event_id": "401910074",
-      "start_utc": "2026-12-02T04:00Z",
-      "home": "POR",
-      "away": "MIN",
-      "details": "POR -2.5",
-      "total": 219.5,
-      "provider": "Draft Kings"
-    }
-  ]
+  "as_of_utc": "2026-12-02T11:43:34.536091+00:00",
+  "as_of_et": "2026-12-02T06:43:34.536091-05:00",
+  "as_of_kst": "2026-12-02T20:43:34.536091+09:00",
+  "date_et": "20261130",
+  "rows": []
 }
