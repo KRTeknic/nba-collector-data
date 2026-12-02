@@ -1,0 +1,85 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-02T18:06:49.908087+00:00",
+  "as_of_et": "2026-12-02T13:06:49.908087-05:00",
+  "as_of_kst": "2026-12-03T03:06:49.908087+09:00",
+  "rows": [
+    {
+      "game": "Memphis @ Detroit",
+      "crew_chief": "Scott Foster (#48)",
+      "referee": "Ray Acosta (#54)",
+      "umpire": "Nate Cearley (#84)",
+      "alternate": ""
+    },
+    {
+      "game": "Denver @ Philadelphia",
+      "crew_chief": "James Capers (#19)",
+      "referee": "Aaron Smith (#51)",
+      "umpire": "Brandon Schwab (#49)",
+      "alternate": ""
+    },
+    {
+      "game": "Charlotte @ Boston",
+      "crew_chief": "Zach Zarba (#15)",
+      "referee": "Brent Barnaky (#36)",
+      "umpire": "Derrick Collins (#11)",
+      "alternate": ""
+    },
+    {
+      "game": "Orlando @ Dallas",
+      "crew_chief": "Ben Taylor (#46)",
+      "referee": "Nate Green (#41)",
+      "umpire": "Jenna Reneau (#93)",
+      "alternate": ""
+    },
+    {
+      "game": "New York @ Milwaukee",
+      "crew_chief": "Sean Wright (#4)",
+      "referee": "Dedric Taylor (#21)",
+      "umpire": "Tyler Ricks (#95)",
+      "alternate": ""
+    },
+    {
+      "game": "L.A. Lakers @ New Orleans",
+      "crew_chief": "Josh Tiven (#58)",
+      "referee": "Jonathan Sterling (#17)",
+      "umpire": "JD Ralls (#80)",
+      "alternate": ""
+    },
+    {
+      "game": "Brooklyn @ Oklahoma City",
+      "crew_chief": "JB DeRosa (#14)",
+      "referee": "Sean Corbin (#33)",
+      "umpire": "Rodney Mott (#71)",
+      "alternate": ""
+    },
+    {
+      "game": "Sacramento @ Phoenix",
+      "crew_chief": "Karl Lane (#77)",
+      "referee": "Jacyn Goble (#68)",
+      "umpire": "Suyash Mehta (#47)",
+      "alternate": ""
+    },
+    {
+      "game": "Minnesota @ LA Clippers",
+      "crew_chief": "Tre Maddox (#23)",
+      "referee": "Mousa Dagher (#28)",
+      "umpire": "Phenizee Ransom (#70)",
+      "alternate": ""
+    },
+    {
+      "game": "Indiana @ Atlanta",
+      "crew_chief": "John Goble (#10)",
+      "referee": "Eric Dalen (#37)",
+      "umpire": "Evan Scott (#22)",
+      "alternate": ""
+    },
+    {
+      "game": "Toronto @ San Antonio",
+      "crew_chief": "Courtney Kirkland (#61)",
+      "referee": "CJ Washington (#12)",
+      "umpire": "Matt Kallio (#53)",
+      "alternate": ""
+    }
+  ]
+}
