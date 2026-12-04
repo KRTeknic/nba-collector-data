@@ -1,0 +1,22 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-04T21:27:07.456192+00:00",
+  "as_of_et": "2026-12-04T16:27:07.456192-05:00",
+  "as_of_kst": "2026-12-05T06:27:07.456192+09:00",
+  "rows": [
+    {
+      "game": "Philadelphia @ Atlanta",
+      "crew_chief": "Tyler Ford (#39)",
+      "referee": "Kevin Cutler (#34)",
+      "umpire": "CJ Washington (#12)",
+      "alternate": ""
+    },
+    {
+      "game": "San Antonio @ Dallas",
+      "crew_chief": "Scott Foster (#48)",
+      "referee": "Sean Corbin (#33)",
+      "umpire": "Brandon Adair (#67)",
+      "alternate": ""
+    }
+  ]
+}

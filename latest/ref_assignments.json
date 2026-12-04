@@ -1,28 +1,21 @@
 {
   "source": "official.nba.com/referee-assignments",
-  "as_of_utc": "2026-12-03T22:02:44.350367+00:00",
-  "as_of_et": "2026-12-03T17:02:44.350367-05:00",
-  "as_of_kst": "2026-12-04T07:02:44.350367+09:00",
+  "as_of_utc": "2026-12-04T21:27:07.456192+00:00",
+  "as_of_et": "2026-12-04T16:27:07.456192-05:00",
+  "as_of_kst": "2026-12-05T06:27:07.456192+09:00",
   "rows": [
     {
-      "game": "Washington @ Miami",
-      "crew_chief": "Brian Forte (#45)",
-      "referee": "Mark Lindsay (#29)",
-      "umpire": "Sha'Rae Mitchell (#98)",
+      "game": "Philadelphia @ Atlanta",
+      "crew_chief": "Tyler Ford (#39)",
+      "referee": "Kevin Cutler (#34)",
+      "umpire": "CJ Washington (#12)",
       "alternate": ""
     },
     {
-      "game": "Cleveland @ Chicago",
-      "crew_chief": "Zach Zarba (#15)",
-      "referee": "Brent Barnaky (#36)",
-      "umpire": "Gina Catanzariti (#75)",
-      "alternate": ""
-    },
-    {
-      "game": "Utah @ Portland",
-      "crew_chief": "Jacyn Goble (#68)",
-      "referee": "Mousa Dagher (#28)",
-      "umpire": "Phenizee Ransom (#70)",
+      "game": "San Antonio @ Dallas",
+      "crew_chief": "Scott Foster (#48)",
+      "referee": "Sean Corbin (#33)",
+      "umpire": "Brandon Adair (#67)",
       "alternate": ""
     }
   ]
