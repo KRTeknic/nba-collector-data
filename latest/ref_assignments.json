@@ -1,21 +1,21 @@
 {
   "source": "official.nba.com/referee-assignments",
-  "as_of_utc": "2026-12-05T04:12:54.356643+00:00",
-  "as_of_et": "2026-12-04T23:12:54.356643-05:00",
-  "as_of_kst": "2026-12-05T13:12:54.356643+09:00",
+  "as_of_utc": "2026-12-05T21:15:11.998308+00:00",
+  "as_of_et": "2026-12-05T16:15:11.998308-05:00",
+  "as_of_kst": "2026-12-06T06:15:11.998308+09:00",
   "rows": [
     {
-      "game": "Philadelphia @ Atlanta",
-      "crew_chief": "Tyler Ford (#39)",
-      "referee": "Kevin Cutler (#34)",
-      "umpire": "CJ Washington (#12)",
+      "game": "Boston @ Detroit",
+      "crew_chief": "Curtis Blair (#74)",
+      "referee": "Justin Van Duyne (#64)",
+      "umpire": "Evan Scott (#22)",
       "alternate": ""
     },
     {
-      "game": "San Antonio @ Dallas",
-      "crew_chief": "Scott Foster (#48)",
-      "referee": "Sean Corbin (#33)",
-      "umpire": "Brandon Adair (#67)",
+      "game": "Memphis @ Portland",
+      "crew_chief": "James Capers (#19)",
+      "referee": "Ed Malloy (#7)",
+      "umpire": "Che Flores (#91)",
       "alternate": ""
     }
   ]
