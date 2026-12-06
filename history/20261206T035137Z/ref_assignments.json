@@ -1,0 +1,22 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-06T03:51:37.746918+00:00",
+  "as_of_et": "2026-12-05T22:51:37.746918-05:00",
+  "as_of_kst": "2026-12-06T12:51:37.746918+09:00",
+  "rows": [
+    {
+      "game": "Boston @ Detroit",
+      "crew_chief": "Curtis Blair (#74)",
+      "referee": "Justin Van Duyne (#64)",
+      "umpire": "Evan Scott (#22)",
+      "alternate": ""
+    },
+    {
+      "game": "Memphis @ Portland",
+      "crew_chief": "James Capers (#19)",
+      "referee": "Ed Malloy (#7)",
+      "umpire": "Che Flores (#91)",
+      "alternate": ""
+    }
+  ]
+}
