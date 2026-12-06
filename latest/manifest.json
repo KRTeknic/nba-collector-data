@@ -1,28 +1,17 @@
 {
-  "as_of_utc": "2026-12-06T21:13:03.173916+00:00",
-  "as_of_kst": "2026-12-07T06:13:03.173916+09:00",
-  "as_of_et": "2026-12-06T16:13:03.173916-05:00",
-  "date_et": "20261204",
-  "date_et_resolve_scores": {
-    "20261204": {
-      "matched": 0,
-      "events": 2
-    },
-    "20261205": {
-      "matched": 0,
-      "events": 2
-    },
-    "20261206": {
-      "matched": 0,
-      "events": 7
-    }
-  },
-  "status": {
+  "status": "OK",
+  "run_slot": "2205",
+  "as_of_utc": "2026-12-06T21:14:22.381413+00:00",
+  "as_of_kst": "2026-12-07T06:14:22.381413+09:00",
+  "as_of_et": "2026-12-06T16:14:22.381413-05:00",
+  "date_et": "20261206",
+  "status_detail": {
     "ESPN_SCOREBOARD": "OK",
-    "ESPN_ODDS": "UNAVAILABLE: No odds in payload",
+    "ESPN_ODDS": "OK",
+    "NBA_CDN_SCOREBOARD": "FAILED: 403 Client Error: Forbidden for url: https://cdn.nba.com/static/json/liveData/scoreboard/todaysScoreboard_00.json",
     "NBA_SCHEDULE_LEAGUEV2": "FAILED: 403 Client Error: Forbidden for url: https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json",
     "NBA_REF_ASSIGNMENTS": "OK",
-    "LINEUPS_AUX": "OK",
-    "CBS_INJURIES_AUX": "OK"
+    "NBA_INJURY_PDF": "FAILED: Not found (all candidates failed)",
+    "FATIGUE_PACK": "OK"
   }
 }
