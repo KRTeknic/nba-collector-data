@@ -1,0 +1,57 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-07T04:09:40.942028+00:00",
+  "as_of_et": "2026-12-06T23:09:40.942028-05:00",
+  "as_of_kst": "2026-12-07T13:09:40.942028+09:00",
+  "rows": [
+    {
+      "game": "Phoenix @ Houston",
+      "crew_chief": "Nick Buchert (#3)",
+      "referee": "Brian Forte (#45)",
+      "umpire": "Dannica Baroody (#89)",
+      "alternate": ""
+    },
+    {
+      "game": "Milwaukee @ Utah",
+      "crew_chief": "Scott Foster (#48)",
+      "referee": "Eric Dalen (#37)",
+      "umpire": "Intae Hwang (#73)",
+      "alternate": ""
+    },
+    {
+      "game": "Orlando @ Cleveland",
+      "crew_chief": "Kevin Cutler (#34)",
+      "referee": "Tre Maddox (#23)",
+      "umpire": "Simone Jelks (#81)",
+      "alternate": ""
+    },
+    {
+      "game": "Washington @ New York",
+      "crew_chief": "Ray Acosta (#54)",
+      "referee": "Ashley Moyer-Gleich (#13)",
+      "umpire": "Suyash Mehta (#47)",
+      "alternate": ""
+    },
+    {
+      "game": "LA Clippers @ Minnesota",
+      "crew_chief": "Justin Van Duyne (#64)",
+      "referee": "Jason Goldenberg (#35)",
+      "umpire": "Matt Myers (#43)",
+      "alternate": ""
+    },
+    {
+      "game": "L.A. Lakers @ Oklahoma City",
+      "crew_chief": "Tyler Ford (#39)",
+      "referee": "Mousa Dagher (#28)",
+      "umpire": "John Conley (#56)",
+      "alternate": ""
+    },
+    {
+      "game": "Sacramento @ Denver",
+      "crew_chief": "Courtney Kirkland (#61)",
+      "referee": "Eric Lewis (#42)",
+      "umpire": "Jenna Reneau (#93)",
+      "alternate": ""
+    }
+  ]
+}

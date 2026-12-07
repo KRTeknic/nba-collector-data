@@ -1,62 +1,8 @@
 {
   "source": "ESPN_SCOREBOARD.odds",
-  "as_of_utc": "2026-12-06T21:14:22.381413+00:00",
-  "as_of_et": "2026-12-06T16:14:22.381413-05:00",
-  "as_of_kst": "2026-12-07T06:14:22.381413+09:00",
-  "rows": [
-    {
-      "event_id": "401937097",
-      "start_utc": "2026-12-06T22:00Z",
-      "home": "UTAH",
-      "away": "MIL",
-      "details": "UTAH -2.5",
-      "total": 231.5,
-      "provider": "Draft Kings"
-    },
-    {
-      "event_id": "401937098",
-      "start_utc": "2026-12-06T23:00Z",
-      "home": "CLE",
-      "away": "ORL",
-      "details": "CLE -1.5",
-      "total": 221.5,
-      "provider": "Draft Kings"
-    },
-    {
-      "event_id": "401937099",
-      "start_utc": "2026-12-06T23:00Z",
-      "home": "NY",
-      "away": "WSH",
-      "details": "NY -10.5",
-      "total": 216.5,
-      "provider": "Draft Kings"
-    },
-    {
-      "event_id": "401937100",
-      "start_utc": "2026-12-07T00:00Z",
-      "home": "MIN",
-      "away": "LAC",
-      "details": "MIN -7.5",
-      "total": 217.5,
-      "provider": "Draft Kings"
-    },
-    {
-      "event_id": "401937101",
-      "start_utc": "2026-12-07T00:00Z",
-      "home": "OKC",
-      "away": "LAL",
-      "details": "OKC -1.5",
-      "total": 224.5,
-      "provider": "Draft Kings"
-    },
-    {
-      "event_id": "401937102",
-      "start_utc": "2026-12-07T02:00Z",
-      "home": "DEN",
-      "away": "SAC",
-      "details": "DEN -14.5",
-      "total": 230.5,
-      "provider": "Draft Kings"
-    }
-  ]
+  "as_of_utc": "2026-12-07T04:09:40.942028+00:00",
+  "as_of_et": "2026-12-06T23:09:40.942028-05:00",
+  "as_of_kst": "2026-12-07T13:09:40.942028+09:00",
+  "date_et": "20261204",
+  "rows": []
 }
