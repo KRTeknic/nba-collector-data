@@ -1,0 +1,24 @@
+{
+  "source": "ESPN_SCOREBOARD.final_only",
+  "as_of_utc": "2026-12-08T02:54:49.327616+00:00",
+  "as_of_et": "2026-12-07T21:54:49.327616-05:00",
+  "as_of_kst": "2026-12-08T11:54:49.327616+09:00",
+  "rows": [
+    {
+      "event_id": "401909452",
+      "start_utc": "2026-12-06T00:30Z",
+      "home": "DET",
+      "away": "BOS",
+      "home_score": "103",
+      "away_score": "117"
+    },
+    {
+      "event_id": "401909453",
+      "start_utc": "2026-12-06T03:00Z",
+      "home": "POR",
+      "away": "MEM",
+      "home_score": "88",
+      "away_score": "102"
+    }
+  ]
+}

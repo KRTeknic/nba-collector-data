@@ -1,0 +1,36 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-08T02:54:49.327616+00:00",
+  "as_of_et": "2026-12-07T21:54:49.327616-05:00",
+  "as_of_kst": "2026-12-08T11:54:49.327616+09:00",
+  "rows": [
+    {
+      "game": "Miami @ Indiana",
+      "crew_chief": "Karl Lane (#77)",
+      "referee": "Jacyn Goble (#68)",
+      "umpire": "Scott Twardoski (#52)",
+      "alternate": ""
+    },
+    {
+      "game": "Charlotte @ Toronto",
+      "crew_chief": "Josh Tiven (#58)",
+      "referee": "Mark Lindsay (#29)",
+      "umpire": "Chelisa Painter (#79)",
+      "alternate": ""
+    },
+    {
+      "game": "Brooklyn @ Chicago",
+      "crew_chief": "James Capers (#19)",
+      "referee": "Bill Kennedy (#55)",
+      "umpire": "CJ Washington (#12)",
+      "alternate": ""
+    },
+    {
+      "game": "Golden State @ New Orleans",
+      "crew_chief": "Brent Barnaky (#36)",
+      "referee": "Aaron Smith (#51)",
+      "umpire": "Tyler Ricks (#95)",
+      "alternate": ""
+    }
+  ]
+}
