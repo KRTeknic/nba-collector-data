@@ -1,40 +1,7 @@
 {
   "source": "ESPN_SCOREBOARD.final_only",
-  "as_of_utc": "2026-12-10T04:01:39.409417+00:00",
-  "as_of_et": "2026-12-09T23:01:39.409417-05:00",
-  "as_of_kst": "2026-12-10T13:01:39.409417+09:00",
-  "rows": [
-    {
-      "event_id": "401937103",
-      "start_utc": "2026-12-08T00:00Z",
-      "home": "IND",
-      "away": "MIA",
-      "home_score": "138",
-      "away_score": "110"
-    },
-    {
-      "event_id": "401937104",
-      "start_utc": "2026-12-08T00:30Z",
-      "home": "TOR",
-      "away": "CHA",
-      "home_score": "117",
-      "away_score": "111"
-    },
-    {
-      "event_id": "401937105",
-      "start_utc": "2026-12-08T01:00Z",
-      "home": "CHI",
-      "away": "BKN",
-      "home_score": "91",
-      "away_score": "118"
-    },
-    {
-      "event_id": "401937106",
-      "start_utc": "2026-12-08T01:00Z",
-      "home": "NO",
-      "away": "GS",
-      "home_score": "119",
-      "away_score": "120"
-    }
-  ]
+  "as_of_utc": "2026-12-10T11:12:38.655631+00:00",
+  "as_of_et": "2026-12-10T06:12:38.655631-05:00",
+  "as_of_kst": "2026-12-10T20:12:38.655631+09:00",
+  "rows": []
 }
