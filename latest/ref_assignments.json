@@ -1,7 +1,15 @@
 {
   "source": "official.nba.com/referee-assignments",
-  "as_of_utc": "2026-12-11T11:58:58.217163+00:00",
-  "as_of_et": "2026-12-11T06:58:58.217163-05:00",
-  "as_of_kst": "2026-12-11T20:58:58.217163+09:00",
-  "rows": []
+  "as_of_utc": "2026-12-12T06:28:44.848490+00:00",
+  "as_of_et": "2026-12-12T01:28:44.848490-05:00",
+  "as_of_kst": "2026-12-12T15:28:44.848490+09:00",
+  "rows": [
+    {
+      "game": "San Antonio @ Boston",
+      "crew_chief": "Zach Zarba (#15)",
+      "referee": "Gediminas Petraitis (#50)",
+      "umpire": "John Butler (#30)",
+      "alternate": ""
+    }
+  ]
 }
