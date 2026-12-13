@@ -1,64 +1,7 @@
 {
   "source": "official.nba.com/referee-assignments",
-  "as_of_utc": "2026-12-13T05:09:39.456322+00:00",
-  "as_of_et": "2026-12-13T00:09:39.456322-05:00",
-  "as_of_kst": "2026-12-13T14:09:39.456322+09:00",
-  "rows": [
-    {
-      "game": "Milwaukee @ Memphis",
-      "crew_chief": "Curtis Blair (#74)",
-      "referee": "Aaron Smith (#51)",
-      "umpire": "John Conley (#56)",
-      "alternate": ""
-    },
-    {
-      "game": "Charlotte @ Washington",
-      "crew_chief": "James Williams (#60)",
-      "referee": "Kevin Scott (#24)",
-      "umpire": "Pat O'Connell (#90)",
-      "alternate": ""
-    },
-    {
-      "game": "Orlando @ Philadelphia",
-      "crew_chief": "Ed Malloy (#7)",
-      "referee": "Andy Nagy (#18)",
-      "umpire": "Matt Kallio (#53)",
-      "alternate": ""
-    },
-    {
-      "game": "Golden State @ Cleveland",
-      "crew_chief": "Tony Brothers (#25)",
-      "referee": "Jason Goldenberg (#35)",
-      "umpire": "Brent Haskill (#92)",
-      "alternate": ""
-    },
-    {
-      "game": "New York @ Miami",
-      "crew_chief": "Tyler Ford (#39)",
-      "referee": "JB DeRosa (#14)",
-      "umpire": "Brandon Adair (#67)",
-      "alternate": ""
-    },
-    {
-      "game": "Minnesota @ Phoenix",
-      "crew_chief": "Tre Maddox (#23)",
-      "referee": "Eric Lewis (#42)",
-      "umpire": "JT Orr (#72)",
-      "alternate": ""
-    },
-    {
-      "game": "Denver @ Utah",
-      "crew_chief": "Ben Taylor (#46)",
-      "referee": "Sean Corbin (#33)",
-      "umpire": "Mousa Dagher (#28)",
-      "alternate": ""
-    },
-    {
-      "game": "Atlanta @ Portland",
-      "crew_chief": "Mitchell Ervin (#27)",
-      "referee": "Ray Acosta (#54)",
-      "umpire": "Scott Twardoski (#52)",
-      "alternate": ""
-    }
-  ]
+  "as_of_utc": "2026-12-13T09:57:55.822397+00:00",
+  "as_of_et": "2026-12-13T04:57:55.822397-05:00",
+  "as_of_kst": "2026-12-13T18:57:55.822397+09:00",
+  "rows": []
 }

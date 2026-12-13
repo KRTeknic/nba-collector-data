@@ -1,0 +1,16 @@
+{
+  "source": "ESPN_SCOREBOARD.final_only",
+  "as_of_utc": "2026-12-13T09:57:55.822397+00:00",
+  "as_of_et": "2026-12-13T04:57:55.822397-05:00",
+  "as_of_kst": "2026-12-13T18:57:55.822397+09:00",
+  "rows": [
+    {
+      "event_id": "401909456",
+      "start_utc": "2026-12-12T01:00Z",
+      "home": "BOS",
+      "away": "SA",
+      "home_score": "94",
+      "away_score": "84"
+    }
+  ]
+}
