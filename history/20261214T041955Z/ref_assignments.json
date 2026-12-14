@@ -1,0 +1,50 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-14T04:19:55.463667+00:00",
+  "as_of_et": "2026-12-13T23:19:55.463667-05:00",
+  "as_of_kst": "2026-12-14T13:19:55.463667+09:00",
+  "rows": [
+    {
+      "game": "Boston @ Brooklyn",
+      "crew_chief": "Sean Wright (#4)",
+      "referee": "Jacyn Goble (#68)",
+      "umpire": "Tyler Ricks (#95)",
+      "alternate": ""
+    },
+    {
+      "game": "Toronto @ Oklahoma City",
+      "crew_chief": "Karl Lane (#77)",
+      "referee": "Mark Lindsay (#29)",
+      "umpire": "Dannica Baroody (#89)",
+      "alternate": ""
+    },
+    {
+      "game": "Detroit @ Indiana",
+      "crew_chief": "Marc Davis (#8)",
+      "referee": "Marat Kogut (#32)",
+      "umpire": "Biniam Maru (#94)",
+      "alternate": ""
+    },
+    {
+      "game": "Houston @ Chicago",
+      "crew_chief": "Justin Van Duyne (#64)",
+      "referee": "Nate Green (#41)",
+      "umpire": "Dedric Taylor (#21)",
+      "alternate": ""
+    },
+    {
+      "game": "LA Clippers @ San Antonio",
+      "crew_chief": "John Goble (#10)",
+      "referee": "Eric Lewis (#42)",
+      "umpire": "Che Flores (#91)",
+      "alternate": ""
+    },
+    {
+      "game": "New Orleans @ Sacramento",
+      "crew_chief": "Zach Zarba (#15)",
+      "referee": "Bill Kennedy (#55)",
+      "umpire": "JT Orr (#72)",
+      "alternate": ""
+    }
+  ]
+}
