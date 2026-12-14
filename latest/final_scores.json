@@ -1,16 +1,72 @@
 {
   "source": "ESPN_SCOREBOARD.final_only",
-  "as_of_utc": "2026-12-14T04:19:55.463667+00:00",
-  "as_of_et": "2026-12-13T23:19:55.463667-05:00",
-  "as_of_kst": "2026-12-14T13:19:55.463667+09:00",
+  "as_of_utc": "2026-12-14T10:38:02.128628+00:00",
+  "as_of_et": "2026-12-14T05:38:02.128628-05:00",
+  "as_of_kst": "2026-12-14T19:38:02.128628+09:00",
   "rows": [
     {
-      "event_id": "401909456",
-      "start_utc": "2026-12-12T01:00Z",
-      "home": "BOS",
-      "away": "SA",
-      "home_score": "94",
-      "away_score": "84"
+      "event_id": "401910090",
+      "start_utc": "2026-12-12T22:00Z",
+      "home": "MEM",
+      "away": "MIL",
+      "home_score": "136",
+      "away_score": "103"
+    },
+    {
+      "event_id": "401910091",
+      "start_utc": "2026-12-13T00:00Z",
+      "home": "WSH",
+      "away": "CHA",
+      "home_score": "90",
+      "away_score": "96"
+    },
+    {
+      "event_id": "401910092",
+      "start_utc": "2026-12-13T00:30Z",
+      "home": "PHI",
+      "away": "ORL",
+      "home_score": "100",
+      "away_score": "118"
+    },
+    {
+      "event_id": "401910093",
+      "start_utc": "2026-12-13T01:00Z",
+      "home": "CLE",
+      "away": "GS",
+      "home_score": "106",
+      "away_score": "116"
+    },
+    {
+      "event_id": "401910094",
+      "start_utc": "2026-12-13T01:30Z",
+      "home": "MIA",
+      "away": "NY",
+      "home_score": "104",
+      "away_score": "98"
+    },
+    {
+      "event_id": "401910095",
+      "start_utc": "2026-12-13T02:00Z",
+      "home": "PHX",
+      "away": "MIN",
+      "home_score": "119",
+      "away_score": "131"
+    },
+    {
+      "event_id": "401910096",
+      "start_utc": "2026-12-13T02:30Z",
+      "home": "UTAH",
+      "away": "DEN",
+      "home_score": "123",
+      "away_score": "137"
+    },
+    {
+      "event_id": "401910097",
+      "start_utc": "2026-12-13T03:00Z",
+      "home": "POR",
+      "away": "ATL",
+      "home_score": "114",
+      "away_score": "121"
     }
   ]
 }
