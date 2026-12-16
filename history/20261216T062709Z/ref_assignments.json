@@ -1,0 +1,22 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-16T06:27:09.742436+00:00",
+  "as_of_et": "2026-12-16T01:27:09.742436-05:00",
+  "as_of_kst": "2026-12-16T15:27:09.742436+09:00",
+  "rows": [
+    {
+      "game": "San Antonio @ Cleveland",
+      "crew_chief": "Sean Wright (#4)",
+      "referee": "Jacyn Goble (#68)",
+      "umpire": "Tyler Ricks (#95)",
+      "alternate": ""
+    },
+    {
+      "game": "Denver @ Portland",
+      "crew_chief": "Zach Zarba (#15)",
+      "referee": "Karl Lane (#77)",
+      "umpire": "JT Orr (#72)",
+      "alternate": ""
+    }
+  ]
+}
