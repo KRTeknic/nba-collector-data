@@ -1,8 +1,125 @@
 {
   "source": "ESPN_SCOREBOARD.odds",
-  "as_of_utc": "2026-12-16T21:39:00.132688+00:00",
-  "as_of_et": "2026-12-16T16:39:00.132688-05:00",
-  "as_of_kst": "2026-12-17T06:39:00.132688+09:00",
-  "date_et": "20261214",
-  "rows": []
+  "as_of_utc": "2026-12-16T21:39:41.009042+00:00",
+  "as_of_et": "2026-12-16T16:39:41.009042-05:00",
+  "as_of_kst": "2026-12-17T06:39:41.009042+09:00",
+  "rows": [
+    {
+      "event_id": "401910117",
+      "start_utc": "2026-12-17T00:00Z",
+      "home": "BOS",
+      "away": "WSH",
+      "details": "BOS -11.5",
+      "total": 217.5,
+      "provider": "Draft Kings"
+    },
+    {
+      "event_id": "401910118",
+      "start_utc": "2026-12-17T00:00Z",
+      "home": "CHA",
+      "away": "LAC",
+      "details": "CHA -3.5",
+      "total": 210.5,
+      "provider": "Draft Kings"
+    },
+    {
+      "event_id": "401910119",
+      "start_utc": "2026-12-17T00:00Z",
+      "home": "DET",
+      "away": "PHX",
+      "details": "DET -5.5",
+      "total": 214.5,
+      "provider": "Draft Kings"
+    },
+    {
+      "event_id": "401910120",
+      "start_utc": "2026-12-17T00:00Z",
+      "home": "IND",
+      "away": "GS",
+      "details": "IND -4.5",
+      "total": 228.5,
+      "provider": "Draft Kings"
+    },
+    {
+      "event_id": "401910121",
+      "start_utc": "2026-12-17T00:00Z",
+      "home": "ORL",
+      "away": "CLE",
+      "details": "ORL -2.5",
+      "total": 220.5,
+      "provider": "Draft Kings"
+    },
+    {
+      "event_id": "401910122",
+      "start_utc": "2026-12-17T00:30Z",
+      "home": "BKN",
+      "away": "DAL",
+      "details": "DAL -4.5",
+      "total": 224.5,
+      "provider": "Draft Kings"
+    },
+    {
+      "event_id": "401910123",
+      "start_utc": "2026-12-17T00:30Z",
+      "home": "TOR",
+      "away": "SA",
+      "details": "TOR -4.5",
+      "total": 217.5,
+      "provider": "Draft Kings"
+    },
+    {
+      "event_id": "401910124",
+      "start_utc": "2026-12-17T01:00Z",
+      "home": "CHI",
+      "away": "UTAH",
+      "details": "CHI -1.5",
+      "total": 236.5,
+      "provider": "Draft Kings"
+    },
+    {
+      "event_id": "401910125",
+      "start_utc": "2026-12-17T01:00Z",
+      "home": "MEM",
+      "away": "MIA",
+      "details": "MIA -1.5",
+      "total": 227.5,
+      "provider": "Draft Kings"
+    },
+    {
+      "event_id": "401910126",
+      "start_utc": "2026-12-17T01:00Z",
+      "home": "NO",
+      "away": "NY",
+      "details": "NY -6.5",
+      "total": 224.5,
+      "provider": "Draft Kings"
+    },
+    {
+      "event_id": "401910127",
+      "start_utc": "2026-12-17T01:00Z",
+      "home": "OKC",
+      "away": "SAC",
+      "details": "OKC -14.5",
+      "total": 224.5,
+      "provider": "Draft Kings"
+    },
+    {
+      "event_id": "401910128",
+      "start_utc": "2026-12-17T01:30Z",
+      "home": "HOU",
+      "away": "MIL",
+      "details": "HOU -15.5",
+      "total": 229.5,
+      "provider": "Draft Kings"
+    },
+    {
+      "event_id": "401910129",
+      "start_utc": "2026-12-17T02:30Z",
+      "home": "MIN",
+      "away": "LAL",
+      "details": "MIN -3.5",
+      "total": 223.5,
+      "provider": "Draft Kings"
+    }
+  ]
 }
