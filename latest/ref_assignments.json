@@ -1,98 +1,28 @@
 {
   "source": "official.nba.com/referee-assignments",
-  "as_of_utc": "2026-12-17T03:10:07.649394+00:00",
-  "as_of_et": "2026-12-16T22:10:07.649394-05:00",
-  "as_of_kst": "2026-12-17T12:10:07.649394+09:00",
+  "as_of_utc": "2026-12-17T18:19:27.841504+00:00",
+  "as_of_et": "2026-12-17T13:19:27.841504-05:00",
+  "as_of_kst": "2026-12-18T03:19:27.841504+09:00",
   "rows": [
     {
-      "game": "Washington @ Boston",
-      "crew_chief": "Nick Buchert (#3)",
-      "referee": "Kevin Cutler (#34)",
-      "umpire": "Simone Jelks (#81)",
+      "game": "Portland @ Indiana",
+      "crew_chief": "Brian Forte (#45)",
+      "referee": "Andy Nagy (#18)",
+      "umpire": "Brett Nansel (#44)",
       "alternate": ""
     },
     {
-      "game": "LA Clippers @ Charlotte",
-      "crew_chief": "Courtney Kirkland (#61)",
-      "referee": "Ashley Moyer-Gleich (#13)",
-      "umpire": "Matt Kallio (#53)",
+      "game": "Dallas @ Philadelphia",
+      "crew_chief": "Sean Wright (#4)",
+      "referee": "Eric Lewis (#42)",
+      "umpire": "Tyler Ricks (#95)",
       "alternate": ""
     },
     {
-      "game": "Phoenix @ Detroit",
-      "crew_chief": "Ed Malloy (#7)",
-      "referee": "Jacyn Goble (#68)",
-      "umpire": "Intae Hwang (#73)",
-      "alternate": ""
-    },
-    {
-      "game": "Golden State @ Indiana",
-      "crew_chief": "James Capers (#19)",
-      "referee": "Justin Van Duyne (#64)",
-      "umpire": "Jonathan Sterling (#17)",
-      "alternate": ""
-    },
-    {
-      "game": "Cleveland @ Orlando",
-      "crew_chief": "Scott Foster (#48)",
-      "referee": "Natalie Sago (#9)",
-      "umpire": "Nate Cearley (#84)",
-      "alternate": ""
-    },
-    {
-      "game": "Dallas @ Brooklyn",
-      "crew_chief": "Tony Brothers (#25)",
-      "referee": "Dedric Taylor (#21)",
-      "umpire": "John Conley (#56)",
-      "alternate": ""
-    },
-    {
-      "game": "San Antonio @ Toronto",
-      "crew_chief": "Kevin Scott (#24)",
-      "referee": "Marat Kogut (#32)",
-      "umpire": "Suyash Mehta (#47)",
-      "alternate": ""
-    },
-    {
-      "game": "Utah @ Chicago",
-      "crew_chief": "Josh Tiven (#58)",
-      "referee": "Gediminas Petraitis (#50)",
-      "umpire": "Klajdi Mulla (#97)",
-      "alternate": ""
-    },
-    {
-      "game": "Miami @ Memphis",
-      "crew_chief": "Mark Lindsay (#29)",
-      "referee": "Eric Dalen (#37)",
-      "umpire": "Pat O'Connell (#90)",
-      "alternate": ""
-    },
-    {
-      "game": "New York @ New Orleans",
-      "crew_chief": "John Goble (#10)",
-      "referee": "Che Flores (#91)",
-      "umpire": "Matt Myers (#43)",
-      "alternate": ""
-    },
-    {
-      "game": "Sacramento @ Oklahoma City",
-      "crew_chief": "Tre Maddox (#23)",
-      "referee": "Sean Corbin (#33)",
-      "umpire": "Scott Twardoski (#52)",
-      "alternate": ""
-    },
-    {
-      "game": "Milwaukee @ Houston",
-      "crew_chief": "James Williams (#60)",
-      "referee": "Bill Kennedy (#55)",
+      "game": "Atlanta @ Denver",
+      "crew_chief": "Marc Davis (#8)",
+      "referee": "Brent Barnaky (#36)",
       "umpire": "Brent Haskill (#92)",
-      "alternate": ""
-    },
-    {
-      "game": "L.A. Lakers @ Minnesota",
-      "crew_chief": "Ben Taylor (#46)",
-      "referee": "Mousa Dagher (#28)",
-      "umpire": "Rodney Mott (#71)",
       "alternate": ""
     }
   ]
