@@ -1,0 +1,24 @@
+{
+  "source": "ESPN_SCOREBOARD.final_only",
+  "as_of_utc": "2026-12-18T02:06:04.945889+00:00",
+  "as_of_et": "2026-12-17T21:06:04.945889-05:00",
+  "as_of_kst": "2026-12-18T11:06:04.945889+09:00",
+  "rows": [
+    {
+      "event_id": "401910115",
+      "start_utc": "2026-12-16T01:00Z",
+      "home": "CLE",
+      "away": "SA",
+      "home_score": "113",
+      "away_score": "117"
+    },
+    {
+      "event_id": "401910116",
+      "start_utc": "2026-12-16T04:00Z",
+      "home": "POR",
+      "away": "DEN",
+      "home_score": "111",
+      "away_score": "120"
+    }
+  ]
+}

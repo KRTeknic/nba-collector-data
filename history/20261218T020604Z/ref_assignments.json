@@ -1,0 +1,29 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-18T02:06:04.945889+00:00",
+  "as_of_et": "2026-12-17T21:06:04.945889-05:00",
+  "as_of_kst": "2026-12-18T11:06:04.945889+09:00",
+  "rows": [
+    {
+      "game": "Portland @ Indiana",
+      "crew_chief": "Brian Forte (#45)",
+      "referee": "Andy Nagy (#18)",
+      "umpire": "Brett Nansel (#44)",
+      "alternate": ""
+    },
+    {
+      "game": "Dallas @ Philadelphia",
+      "crew_chief": "Sean Wright (#4)",
+      "referee": "Eric Lewis (#42)",
+      "umpire": "Tyler Ricks (#95)",
+      "alternate": ""
+    },
+    {
+      "game": "Atlanta @ Denver",
+      "crew_chief": "Marc Davis (#8)",
+      "referee": "Brent Barnaky (#36)",
+      "umpire": "Brent Haskill (#92)",
+      "alternate": ""
+    }
+  ]
+}
