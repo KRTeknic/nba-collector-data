@@ -1,0 +1,36 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-19T17:32:34.481954+00:00",
+  "as_of_et": "2026-12-19T12:32:34.481954-05:00",
+  "as_of_kst": "2026-12-20T02:32:34.481954+09:00",
+  "rows": [
+    {
+      "game": "Portland @ Charlotte",
+      "crew_chief": "James Capers (#19)",
+      "referee": "Brandon Schwab (#49)",
+      "umpire": "Tyler Ricks (#95)",
+      "alternate": ""
+    },
+    {
+      "game": "Orlando @ Atlanta",
+      "crew_chief": "Zach Zarba (#15)",
+      "referee": "Mark Lindsay (#29)",
+      "umpire": "Scott Twardoski (#52)",
+      "alternate": ""
+    },
+    {
+      "game": "Chicago @ Dallas",
+      "crew_chief": "Marc Davis (#8)",
+      "referee": "Brent Barnaky (#36)",
+      "umpire": "Agon Abazi (#88)",
+      "alternate": ""
+    },
+    {
+      "game": "L.A. Lakers @ Denver",
+      "crew_chief": "Josh Tiven (#58)",
+      "referee": "Eric Dalen (#37)",
+      "umpire": "Chelisa Painter (#79)",
+      "alternate": ""
+    }
+  ]
+}

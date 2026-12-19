@@ -1,112 +1,32 @@
 {
   "source": "ESPN_SCOREBOARD.final_only",
-  "as_of_utc": "2026-12-19T01:59:28.906277+00:00",
-  "as_of_et": "2026-12-18T20:59:28.906277-05:00",
-  "as_of_kst": "2026-12-19T10:59:28.906277+09:00",
+  "as_of_utc": "2026-12-19T17:32:34.481954+00:00",
+  "as_of_et": "2026-12-19T12:32:34.481954-05:00",
+  "as_of_kst": "2026-12-20T02:32:34.481954+09:00",
   "rows": [
     {
-      "event_id": "401910117",
-      "start_utc": "2026-12-17T00:00Z",
-      "home": "BOS",
-      "away": "WSH",
-      "home_score": "119",
-      "away_score": "114"
-    },
-    {
-      "event_id": "401910118",
-      "start_utc": "2026-12-17T00:00Z",
-      "home": "CHA",
-      "away": "LAC",
-      "home_score": "109",
-      "away_score": "86"
-    },
-    {
-      "event_id": "401910119",
-      "start_utc": "2026-12-17T00:00Z",
-      "home": "DET",
-      "away": "PHX",
-      "home_score": "108",
-      "away_score": "120"
-    },
-    {
-      "event_id": "401910120",
-      "start_utc": "2026-12-17T00:00Z",
+      "event_id": "401910130",
+      "start_utc": "2026-12-18T00:00Z",
       "home": "IND",
-      "away": "GS",
-      "home_score": "129",
-      "away_score": "106"
+      "away": "POR",
+      "home_score": "100",
+      "away_score": "108"
     },
     {
-      "event_id": "401910121",
-      "start_utc": "2026-12-17T00:00Z",
-      "home": "ORL",
-      "away": "CLE",
-      "home_score": "112",
-      "away_score": "130"
-    },
-    {
-      "event_id": "401910122",
-      "start_utc": "2026-12-17T00:30Z",
-      "home": "BKN",
+      "event_id": "401910131",
+      "start_utc": "2026-12-18T00:00Z",
+      "home": "PHI",
       "away": "DAL",
-      "home_score": "118",
-      "away_score": "124"
+      "home_score": "111",
+      "away_score": "108"
     },
     {
-      "event_id": "401910123",
-      "start_utc": "2026-12-17T00:30Z",
-      "home": "TOR",
-      "away": "SA",
-      "home_score": "93",
-      "away_score": "106"
-    },
-    {
-      "event_id": "401910124",
-      "start_utc": "2026-12-17T01:00Z",
-      "home": "CHI",
-      "away": "UTAH",
-      "home_score": "131",
-      "away_score": "96"
-    },
-    {
-      "event_id": "401910125",
-      "start_utc": "2026-12-17T01:00Z",
-      "home": "MEM",
-      "away": "MIA",
-      "home_score": "113",
-      "away_score": "106"
-    },
-    {
-      "event_id": "401910126",
-      "start_utc": "2026-12-17T01:00Z",
-      "home": "NO",
-      "away": "NY",
-      "home_score": "113",
-      "away_score": "114"
-    },
-    {
-      "event_id": "401910127",
-      "start_utc": "2026-12-17T01:00Z",
-      "home": "OKC",
-      "away": "SAC",
-      "home_score": "113",
-      "away_score": "102"
-    },
-    {
-      "event_id": "401910128",
-      "start_utc": "2026-12-17T01:30Z",
-      "home": "HOU",
-      "away": "MIL",
-      "home_score": "122",
-      "away_score": "111"
-    },
-    {
-      "event_id": "401910129",
-      "start_utc": "2026-12-17T02:47Z",
-      "home": "MIN",
-      "away": "LAL",
-      "home_score": "118",
-      "away_score": "121"
+      "event_id": "401910132",
+      "start_utc": "2026-12-18T02:00Z",
+      "home": "DEN",
+      "away": "ATL",
+      "home_score": "115",
+      "away_score": "122"
     }
   ]
 }
