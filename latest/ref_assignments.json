@@ -1,35 +1,77 @@
 {
   "source": "official.nba.com/referee-assignments",
-  "as_of_utc": "2026-12-20T01:48:21.001548+00:00",
-  "as_of_et": "2026-12-19T20:48:21.001548-05:00",
-  "as_of_kst": "2026-12-20T10:48:21.001548+09:00",
+  "as_of_utc": "2026-12-20T17:41:42.786501+00:00",
+  "as_of_et": "2026-12-20T12:41:42.786501-05:00",
+  "as_of_kst": "2026-12-21T02:41:42.786501+09:00",
   "rows": [
     {
-      "game": "Portland @ Charlotte",
-      "crew_chief": "James Capers (#19)",
-      "referee": "Brandon Schwab (#49)",
-      "umpire": "Tyler Ricks (#95)",
+      "game": "Washington @ Brooklyn",
+      "crew_chief": "Karl Lane (#77)",
+      "referee": "Brian Forte (#45)",
+      "umpire": "Dannica Baroody (#89)",
       "alternate": ""
     },
     {
-      "game": "Orlando @ Atlanta",
-      "crew_chief": "Zach Zarba (#15)",
-      "referee": "Mark Lindsay (#29)",
-      "umpire": "Scott Twardoski (#52)",
+      "game": "Houston @ Toronto",
+      "crew_chief": "Tony Brothers (#25)",
+      "referee": "Jonathan Sterling (#17)",
+      "umpire": "Brandon Adair (#67)",
       "alternate": ""
     },
     {
-      "game": "Chicago @ Dallas",
-      "crew_chief": "Marc Davis (#8)",
-      "referee": "Brent Barnaky (#36)",
-      "umpire": "Agon Abazi (#88)",
+      "game": "Phoenix @ Memphis",
+      "crew_chief": "James Williams (#60)",
+      "referee": "Robert Hussey (#85)",
+      "umpire": "Simone Jelks (#81)",
       "alternate": ""
     },
     {
-      "game": "L.A. Lakers @ Denver",
-      "crew_chief": "Josh Tiven (#58)",
-      "referee": "Eric Dalen (#37)",
-      "umpire": "Chelisa Painter (#79)",
+      "game": "Utah @ Cleveland",
+      "crew_chief": "Ben Taylor (#46)",
+      "referee": "Dedric Taylor (#21)",
+      "umpire": "Jenna Reneau (#93)",
+      "alternate": ""
+    },
+    {
+      "game": "Sacramento @ Miami",
+      "crew_chief": "Bill Kennedy (#55)",
+      "referee": "Ray Acosta (#54)",
+      "umpire": "Suyash Mehta (#47)",
+      "alternate": ""
+    },
+    {
+      "game": "Oklahoma City @ Atlanta",
+      "crew_chief": "Scott Foster (#48)",
+      "referee": "CJ Washington (#12)",
+      "umpire": "Nate Cearley (#84)",
+      "alternate": ""
+    },
+    {
+      "game": "San Antonio @ New Orleans",
+      "crew_chief": "Nick Buchert (#3)",
+      "referee": "Natalie Sago (#9)",
+      "umpire": "Phenizee Ransom (#70)",
+      "alternate": ""
+    },
+    {
+      "game": "Detroit @ Boston",
+      "crew_chief": "Sean Wright (#4)",
+      "referee": "Mousa Dagher (#28)",
+      "umpire": "Brett Nansel (#44)",
+      "alternate": ""
+    },
+    {
+      "game": "Golden State @ Milwaukee",
+      "crew_chief": "Courtney Kirkland (#61)",
+      "referee": "Ashley Moyer-Gleich (#13)",
+      "umpire": "Matt Myers (#43)",
+      "alternate": ""
+    },
+    {
+      "game": "Indiana @ LA Clippers",
+      "crew_chief": "Tre Maddox (#23)",
+      "referee": "John Butler (#30)",
+      "umpire": "JT Orr (#72)",
       "alternate": ""
     }
   ]
