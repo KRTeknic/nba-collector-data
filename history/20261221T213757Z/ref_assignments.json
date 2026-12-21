@@ -1,0 +1,78 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-21T21:37:57.944282+00:00",
+  "as_of_et": "2026-12-21T16:37:57.944282-05:00",
+  "as_of_kst": "2026-12-22T06:37:57.944282+09:00",
+  "rows": [
+    {
+      "game": "Philadelphia @ Charlotte",
+      "crew_chief": "Scott Foster (#48)",
+      "referee": "Jonathan Sterling (#17)",
+      "umpire": "Nate Cearley (#84)",
+      "alternate": ""
+    },
+    {
+      "game": "New York @ Cleveland",
+      "crew_chief": "Marc Davis (#8)",
+      "referee": "Mousa Dagher (#28)",
+      "umpire": "Biniam Maru (#94)",
+      "alternate": ""
+    },
+    {
+      "game": "Sacramento @ Orlando",
+      "crew_chief": "Mitchell Ervin (#27)",
+      "referee": "Nick Buchert (#3)",
+      "umpire": "Evan Scott (#22)",
+      "alternate": ""
+    },
+    {
+      "game": "Portland @ Brooklyn",
+      "crew_chief": "Mark Lindsay (#29)",
+      "referee": "Nate Green (#41)",
+      "umpire": "JD Ralls (#80)",
+      "alternate": ""
+    },
+    {
+      "game": "Chicago @ Miami",
+      "crew_chief": "Curtis Blair (#74)",
+      "referee": "Che Flores (#91)",
+      "umpire": "Phenizee Ransom (#70)",
+      "alternate": ""
+    },
+    {
+      "game": "Phoenix @ Minnesota",
+      "crew_chief": "Josh Tiven (#58)",
+      "referee": "Eric Dalen (#37)",
+      "umpire": "Chelisa Painter (#79)",
+      "alternate": ""
+    },
+    {
+      "game": "Memphis @ New Orleans",
+      "crew_chief": "James Capers (#19)",
+      "referee": "Sean Corbin (#33)",
+      "umpire": "Brandon Schwab (#49)",
+      "alternate": ""
+    },
+    {
+      "game": "Milwaukee @ San Antonio",
+      "crew_chief": "Ed Malloy (#7)",
+      "referee": "Brent Barnaky (#36)",
+      "umpire": "Intae Hwang (#73)",
+      "alternate": ""
+    },
+    {
+      "game": "Indiana @ L.A. Lakers",
+      "crew_chief": "Kevin Cutler (#34)",
+      "referee": "Jason Goldenberg (#35)",
+      "umpire": "Derrick Collins (#11)",
+      "alternate": ""
+    },
+    {
+      "game": "Denver @ LA Clippers",
+      "crew_chief": "JB DeRosa (#14)",
+      "referee": "Jacyn Goble (#68)",
+      "umpire": "Rodney Mott (#71)",
+      "alternate": ""
+    }
+  ]
+}

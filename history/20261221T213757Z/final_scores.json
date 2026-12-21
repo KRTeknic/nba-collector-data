@@ -1,0 +1,88 @@
+{
+  "source": "ESPN_SCOREBOARD.final_only",
+  "as_of_utc": "2026-12-21T21:37:57.944282+00:00",
+  "as_of_et": "2026-12-21T16:37:57.944282-05:00",
+  "as_of_kst": "2026-12-22T06:37:57.944282+09:00",
+  "rows": [
+    {
+      "event_id": "401910149",
+      "start_utc": "2026-12-20T20:00Z",
+      "home": "BKN",
+      "away": "WSH",
+      "home_score": "105",
+      "away_score": "102"
+    },
+    {
+      "event_id": "401910150",
+      "start_utc": "2026-12-20T20:30Z",
+      "home": "TOR",
+      "away": "HOU",
+      "home_score": "108",
+      "away_score": "106"
+    },
+    {
+      "event_id": "401910151",
+      "start_utc": "2026-12-20T21:00Z",
+      "home": "MEM",
+      "away": "PHX",
+      "home_score": "96",
+      "away_score": "105"
+    },
+    {
+      "event_id": "401910152",
+      "start_utc": "2026-12-20T23:00Z",
+      "home": "CLE",
+      "away": "UTAH",
+      "home_score": "119",
+      "away_score": "115"
+    },
+    {
+      "event_id": "401910153",
+      "start_utc": "2026-12-20T23:00Z",
+      "home": "MIA",
+      "away": "SAC",
+      "home_score": "119",
+      "away_score": "107"
+    },
+    {
+      "event_id": "401910154",
+      "start_utc": "2026-12-21T00:00Z",
+      "home": "ATL",
+      "away": "OKC",
+      "home_score": "110",
+      "away_score": "120"
+    },
+    {
+      "event_id": "401910155",
+      "start_utc": "2026-12-21T00:00Z",
+      "home": "NO",
+      "away": "SA",
+      "home_score": "96",
+      "away_score": "109"
+    },
+    {
+      "event_id": "401910156",
+      "start_utc": "2026-12-21T01:00Z",
+      "home": "BOS",
+      "away": "DET",
+      "home_score": "118",
+      "away_score": "115"
+    },
+    {
+      "event_id": "401910157",
+      "start_utc": "2026-12-21T01:00Z",
+      "home": "MIL",
+      "away": "GS",
+      "home_score": "101",
+      "away_score": "116"
+    },
+    {
+      "event_id": "401910158",
+      "start_utc": "2026-12-21T03:00Z",
+      "home": "LAC",
+      "away": "IND",
+      "home_score": "124",
+      "away_score": "132"
+    }
+  ]
+}
