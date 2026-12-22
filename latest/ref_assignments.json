@@ -1,77 +1,28 @@
 {
   "source": "official.nba.com/referee-assignments",
-  "as_of_utc": "2026-12-22T03:49:53.720004+00:00",
-  "as_of_et": "2026-12-21T22:49:53.720004-05:00",
-  "as_of_kst": "2026-12-22T12:49:53.720004+09:00",
+  "as_of_utc": "2026-12-22T19:53:07.346707+00:00",
+  "as_of_et": "2026-12-22T14:53:07.346707-05:00",
+  "as_of_kst": "2026-12-23T04:53:07.346707+09:00",
   "rows": [
     {
-      "game": "Philadelphia @ Charlotte",
-      "crew_chief": "Scott Foster (#48)",
-      "referee": "Jonathan Sterling (#17)",
-      "umpire": "Nate Cearley (#84)",
+      "game": "Toronto @ Washington",
+      "crew_chief": "Bill Kennedy (#55)",
+      "referee": "CJ Washington (#12)",
+      "umpire": "Matt Myers (#43)",
       "alternate": ""
     },
     {
-      "game": "New York @ Cleveland",
-      "crew_chief": "Marc Davis (#8)",
-      "referee": "Mousa Dagher (#28)",
-      "umpire": "Biniam Maru (#94)",
+      "game": "Detroit @ Oklahoma City",
+      "crew_chief": "James Williams (#60)",
+      "referee": "Natalie Sago (#9)",
+      "umpire": "Klajdi Mulla (#97)",
       "alternate": ""
     },
     {
-      "game": "Sacramento @ Orlando",
-      "crew_chief": "Mitchell Ervin (#27)",
-      "referee": "Nick Buchert (#3)",
-      "umpire": "Evan Scott (#22)",
-      "alternate": ""
-    },
-    {
-      "game": "Portland @ Brooklyn",
-      "crew_chief": "Mark Lindsay (#29)",
-      "referee": "Nate Green (#41)",
-      "umpire": "JD Ralls (#80)",
-      "alternate": ""
-    },
-    {
-      "game": "Chicago @ Miami",
-      "crew_chief": "Curtis Blair (#74)",
-      "referee": "Che Flores (#91)",
-      "umpire": "Phenizee Ransom (#70)",
-      "alternate": ""
-    },
-    {
-      "game": "Phoenix @ Minnesota",
-      "crew_chief": "Josh Tiven (#58)",
-      "referee": "Eric Dalen (#37)",
-      "umpire": "Chelisa Painter (#79)",
-      "alternate": ""
-    },
-    {
-      "game": "Memphis @ New Orleans",
-      "crew_chief": "James Capers (#19)",
-      "referee": "Sean Corbin (#33)",
-      "umpire": "Brandon Schwab (#49)",
-      "alternate": ""
-    },
-    {
-      "game": "Milwaukee @ San Antonio",
-      "crew_chief": "Ed Malloy (#7)",
-      "referee": "Brent Barnaky (#36)",
-      "umpire": "Intae Hwang (#73)",
-      "alternate": ""
-    },
-    {
-      "game": "Indiana @ L.A. Lakers",
-      "crew_chief": "Kevin Cutler (#34)",
-      "referee": "Jason Goldenberg (#35)",
-      "umpire": "Derrick Collins (#11)",
-      "alternate": ""
-    },
-    {
-      "game": "Denver @ LA Clippers",
+      "game": "Dallas @ Golden State",
       "crew_chief": "JB DeRosa (#14)",
-      "referee": "Jacyn Goble (#68)",
-      "umpire": "Rodney Mott (#71)",
+      "referee": "John Butler (#30)",
+      "umpire": "JT Orr (#72)",
       "alternate": ""
     }
   ]
