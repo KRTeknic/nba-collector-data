@@ -1,0 +1,32 @@
+{
+  "source": "ESPN_SCOREBOARD.final_only",
+  "as_of_utc": "2026-12-25T02:59:18.637117+00:00",
+  "as_of_et": "2026-12-24T21:59:18.637117-05:00",
+  "as_of_kst": "2026-12-25T11:59:18.637117+09:00",
+  "rows": [
+    {
+      "event_id": "401910169",
+      "start_utc": "2026-12-23T00:00Z",
+      "home": "WSH",
+      "away": "TOR",
+      "home_score": "109",
+      "away_score": "102"
+    },
+    {
+      "event_id": "401910170",
+      "start_utc": "2026-12-23T01:00Z",
+      "home": "OKC",
+      "away": "DET",
+      "home_score": "117",
+      "away_score": "127"
+    },
+    {
+      "event_id": "401910171",
+      "start_utc": "2026-12-23T03:30Z",
+      "home": "GS",
+      "away": "DAL",
+      "home_score": "118",
+      "away_score": "128"
+    }
+  ]
+}
