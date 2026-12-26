@@ -1,0 +1,43 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-26T02:53:41.307249+00:00",
+  "as_of_et": "2026-12-25T21:53:41.307249-05:00",
+  "as_of_kst": "2026-12-26T11:53:41.307249+09:00",
+  "rows": [
+    {
+      "game": "San Antonio @ New York",
+      "crew_chief": "James Capers (#19)",
+      "referee": "Karl Lane (#77)",
+      "umpire": "Sha'Rae Mitchell (#98)",
+      "alternate": ""
+    },
+    {
+      "game": "Miami @ Boston",
+      "crew_chief": "Josh Tiven (#58)",
+      "referee": "Marat Kogut (#32)",
+      "umpire": "Nate Green (#41)",
+      "alternate": ""
+    },
+    {
+      "game": "Philadelphia @ L.A. Lakers",
+      "crew_chief": "Tony Brothers (#25)",
+      "referee": "Natalie Sago (#9)",
+      "umpire": "Robert Hussey (#85)",
+      "alternate": ""
+    },
+    {
+      "game": "Oklahoma City @ Minnesota",
+      "crew_chief": "Marc Davis (#8)",
+      "referee": "Ray Acosta (#54)",
+      "umpire": "John Butler (#30)",
+      "alternate": ""
+    },
+    {
+      "game": "Denver @ Golden State",
+      "crew_chief": "Sean Wright (#4)",
+      "referee": "Ed Malloy (#7)",
+      "umpire": "Jason Goldenberg (#35)",
+      "alternate": ""
+    }
+  ]
+}
