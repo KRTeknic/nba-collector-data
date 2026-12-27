@@ -1,0 +1,40 @@
+{
+  "source": "ESPN_SCOREBOARD.final_only",
+  "as_of_utc": "2026-12-27T02:27:05.365738+00:00",
+  "as_of_et": "2026-12-26T21:27:05.365738-05:00",
+  "as_of_kst": "2026-12-27T11:27:05.365738+09:00",
+  "rows": [
+    {
+      "event_id": "401910187",
+      "start_utc": "2026-12-26T18:00Z",
+      "home": "WSH",
+      "away": "POR",
+      "home_score": "123",
+      "away_score": "113"
+    },
+    {
+      "event_id": "401910188",
+      "start_utc": "2026-12-26T20:30Z",
+      "home": "ATL",
+      "away": "CHA",
+      "home_score": "107",
+      "away_score": "111"
+    },
+    {
+      "event_id": "401910189",
+      "start_utc": "2026-12-26T22:00Z",
+      "home": "UTAH",
+      "away": "IND",
+      "home_score": "114",
+      "away_score": "118"
+    },
+    {
+      "event_id": "401910190",
+      "start_utc": "2026-12-26T23:00Z",
+      "home": "BKN",
+      "away": "NO",
+      "home_score": "113",
+      "away_score": "110"
+    }
+  ]
+}

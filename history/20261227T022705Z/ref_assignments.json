@@ -1,0 +1,64 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-27T02:27:05.365738+00:00",
+  "as_of_et": "2026-12-26T21:27:05.365738-05:00",
+  "as_of_kst": "2026-12-27T11:27:05.365738+09:00",
+  "rows": [
+    {
+      "game": "Portland @ Washington",
+      "crew_chief": "Mitchell Ervin (#27)",
+      "referee": "Eric Dalen (#37)",
+      "umpire": "Evan Scott (#22)",
+      "alternate": ""
+    },
+    {
+      "game": "Charlotte @ Atlanta",
+      "crew_chief": "Curtis Blair (#74)",
+      "referee": "Gediminas Petraitis (#50)",
+      "umpire": "Intae Hwang (#73)",
+      "alternate": ""
+    },
+    {
+      "game": "Indiana @ Utah",
+      "crew_chief": "Tyler Ford (#39)",
+      "referee": "Brandon Schwab (#49)",
+      "umpire": "Jenna Schroeder (#20)",
+      "alternate": ""
+    },
+    {
+      "game": "New Orleans @ Brooklyn",
+      "crew_chief": "Nick Buchert (#3)",
+      "referee": "Marat Kogut (#32)",
+      "umpire": "Biniam Maru (#94)",
+      "alternate": ""
+    },
+    {
+      "game": "Toronto @ Orlando",
+      "crew_chief": "Justin Van Duyne (#64)",
+      "referee": "Andy Nagy (#18)",
+      "umpire": "JT Orr (#72)",
+      "alternate": ""
+    },
+    {
+      "game": "Detroit @ Chicago",
+      "crew_chief": "Mark Lindsay (#29)",
+      "referee": "Eric Lewis (#42)",
+      "umpire": "Chelisa Painter (#79)",
+      "alternate": ""
+    },
+    {
+      "game": "Phoenix @ Dallas",
+      "crew_chief": "Ben Taylor (#46)",
+      "referee": "Jonathan Sterling (#17)",
+      "umpire": "Jenna Reneau (#93)",
+      "alternate": ""
+    },
+    {
+      "game": "Memphis @ LA Clippers",
+      "crew_chief": "Bill Kennedy (#55)",
+      "referee": "Ashley Moyer-Gleich (#13)",
+      "umpire": "Scott Twardoski (#52)",
+      "alternate": ""
+    }
+  ]
+}
