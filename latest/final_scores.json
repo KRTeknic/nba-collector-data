@@ -1,8 +1,8 @@
 {
   "source": "ESPN_SCOREBOARD.final_only",
-  "as_of_utc": "2026-12-27T02:27:05.365738+00:00",
-  "as_of_et": "2026-12-26T21:27:05.365738-05:00",
-  "as_of_kst": "2026-12-27T11:27:05.365738+09:00",
+  "as_of_utc": "2026-12-27T18:25:57.566525+00:00",
+  "as_of_et": "2026-12-27T13:25:57.566525-05:00",
+  "as_of_kst": "2026-12-28T03:25:57.566525+09:00",
   "rows": [
     {
       "event_id": "401910187",
@@ -35,6 +35,38 @@
       "away": "NO",
       "home_score": "113",
       "away_score": "110"
+    },
+    {
+      "event_id": "401910191",
+      "start_utc": "2026-12-27T00:00Z",
+      "home": "ORL",
+      "away": "TOR",
+      "home_score": "94",
+      "away_score": "84"
+    },
+    {
+      "event_id": "401910192",
+      "start_utc": "2026-12-27T01:00Z",
+      "home": "CHI",
+      "away": "DET",
+      "home_score": "106",
+      "away_score": "115"
+    },
+    {
+      "event_id": "401910193",
+      "start_utc": "2026-12-27T01:00Z",
+      "home": "DAL",
+      "away": "PHX",
+      "home_score": "117",
+      "away_score": "109"
+    },
+    {
+      "event_id": "401910194",
+      "start_utc": "2026-12-27T03:30Z",
+      "home": "LAC",
+      "away": "MEM",
+      "home_score": "100",
+      "away_score": "122"
     }
   ]
 }

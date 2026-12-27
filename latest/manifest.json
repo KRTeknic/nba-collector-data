@@ -1,13 +1,9 @@
 {
-  "as_of_utc": "2026-12-27T02:27:05.365738+00:00",
-  "as_of_kst": "2026-12-27T11:27:05.365738+09:00",
-  "as_of_et": "2026-12-26T21:27:05.365738-05:00",
+  "as_of_utc": "2026-12-27T18:25:57.566525+00:00",
+  "as_of_kst": "2026-12-28T03:25:57.566525+09:00",
+  "as_of_et": "2026-12-27T13:25:57.566525-05:00",
   "date_et": "20261226",
   "date_et_resolve_scores": {
-    "20261224": {
-      "matched": 0,
-      "events": 0
-    },
     "20261225": {
       "matched": 0,
       "events": 5
@@ -15,11 +11,15 @@
     "20261226": {
       "matched": 1,
       "events": 8
+    },
+    "20261227": {
+      "matched": 0,
+      "events": 12
     }
   },
   "status": {
     "ESPN_SCOREBOARD": "OK",
-    "ESPN_ODDS": "OK",
+    "ESPN_ODDS": "UNAVAILABLE: No odds in payload",
     "NBA_SCHEDULE_LEAGUEV2": "FAILED: 403 Client Error: Forbidden for url: https://cdn.nba.com/static/json/staticData/scheduleLeagueV2.json",
     "NBA_REF_ASSIGNMENTS": "OK",
     "LINEUPS_AUX": "OK",
