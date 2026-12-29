@@ -1,0 +1,104 @@
+{
+  "source": "ESPN_SCOREBOARD.final_only",
+  "as_of_utc": "2026-12-29T20:43:31.294987+00:00",
+  "as_of_et": "2026-12-29T15:43:31.294987-05:00",
+  "as_of_kst": "2026-12-30T05:43:31.294987+09:00",
+  "rows": [
+    {
+      "event_id": "401910195",
+      "start_utc": "2026-12-27T20:30Z",
+      "home": "HOU",
+      "away": "OKC",
+      "home_score": "102",
+      "away_score": "119"
+    },
+    {
+      "event_id": "401910196",
+      "start_utc": "2026-12-27T23:00Z",
+      "home": "CLE",
+      "away": "WSH",
+      "home_score": "123",
+      "away_score": "104"
+    },
+    {
+      "event_id": "401910197",
+      "start_utc": "2026-12-27T23:00Z",
+      "home": "MIA",
+      "away": "CHA",
+      "home_score": "123",
+      "away_score": "129"
+    },
+    {
+      "event_id": "401910198",
+      "start_utc": "2026-12-27T23:00Z",
+      "home": "NY",
+      "away": "BKN",
+      "home_score": "115",
+      "away_score": "106"
+    },
+    {
+      "event_id": "401910199",
+      "start_utc": "2026-12-27T23:00Z",
+      "home": "ORL",
+      "away": "MIL",
+      "home_score": "113",
+      "away_score": "92"
+    },
+    {
+      "event_id": "401910200",
+      "start_utc": "2026-12-27T23:00Z",
+      "home": "SAC",
+      "away": "UTAH",
+      "home_score": "117",
+      "away_score": "122"
+    },
+    {
+      "event_id": "401910201",
+      "start_utc": "2026-12-28T00:00Z",
+      "home": "DET",
+      "away": "POR",
+      "home_score": "104",
+      "away_score": "97"
+    },
+    {
+      "event_id": "401910202",
+      "start_utc": "2026-12-28T00:00Z",
+      "home": "SA",
+      "away": "ATL",
+      "home_score": "132",
+      "away_score": "96"
+    },
+    {
+      "event_id": "401910203",
+      "start_utc": "2026-12-28T01:00Z",
+      "home": "DEN",
+      "away": "IND",
+      "home_score": "125",
+      "away_score": "102"
+    },
+    {
+      "event_id": "401910204",
+      "start_utc": "2026-12-28T01:30Z",
+      "home": "GS",
+      "away": "MIN",
+      "home_score": "105",
+      "away_score": "104"
+    },
+    {
+      "event_id": "401910205",
+      "start_utc": "2026-12-28T02:00Z",
+      "home": "LAC",
+      "away": "PHI",
+      "home_score": "117",
+      "away_score": "119"
+    },
+    {
+      "event_id": "401910206",
+      "start_utc": "2026-12-28T02:00Z",
+      "home": "LAL",
+      "away": "MEM",
+      "home_score": "110",
+      "away_score": "98"
+    }
+  ]
+}
