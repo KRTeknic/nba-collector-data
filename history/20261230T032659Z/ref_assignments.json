@@ -1,0 +1,71 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2026-12-30T03:26:59.585285+00:00",
+  "as_of_et": "2026-12-29T22:26:59.585285-05:00",
+  "as_of_kst": "2026-12-30T12:26:59.585285+09:00",
+  "rows": [
+    {
+      "game": "Chicago @ Atlanta",
+      "crew_chief": "Courtney Kirkland (#61)",
+      "referee": "Dedric Taylor (#21)",
+      "umpire": "Matt Kallio (#53)",
+      "alternate": ""
+    },
+    {
+      "game": "Orlando @ Charlotte",
+      "crew_chief": "Marc Davis (#8)",
+      "referee": "Eric Dalen (#37)",
+      "umpire": "Biniam Maru (#94)",
+      "alternate": ""
+    },
+    {
+      "game": "LA Clippers @ Indiana",
+      "crew_chief": "Curtis Blair (#74)",
+      "referee": "Sean Corbin (#33)",
+      "umpire": "Evan Scott (#22)",
+      "alternate": ""
+    },
+    {
+      "game": "Miami @ Dallas",
+      "crew_chief": "Sean Wright (#4)",
+      "referee": "Sha'Rae Mitchell (#98)",
+      "umpire": "Dannica Baroody (#89)",
+      "alternate": ""
+    },
+    {
+      "game": "San Antonio @ Memphis",
+      "crew_chief": "JB DeRosa (#14)",
+      "referee": "Andy Nagy (#18)",
+      "umpire": "Derrick Collins (#11)",
+      "alternate": ""
+    },
+    {
+      "game": "Milwaukee @ Oklahoma City",
+      "crew_chief": "Justin Van Duyne (#64)",
+      "referee": "Kevin Cutler (#34)",
+      "umpire": "Matt Myers (#43)",
+      "alternate": ""
+    },
+    {
+      "game": "Brooklyn @ Portland",
+      "crew_chief": "Ed Malloy (#7)",
+      "referee": "Bill Kennedy (#55)",
+      "umpire": "Jenna Reneau (#93)",
+      "alternate": ""
+    },
+    {
+      "game": "Philadelphia @ Sacramento",
+      "crew_chief": "James Williams (#60)",
+      "referee": "Che Flores (#91)",
+      "umpire": "Brett Nansel (#44)",
+      "alternate": ""
+    },
+    {
+      "game": "Houston @ L.A. Lakers",
+      "crew_chief": "Tyler Ford (#39)",
+      "referee": "Brian Forte (#45)",
+      "umpire": "Jenna Schroeder (#20)",
+      "alternate": ""
+    }
+  ]
+}
