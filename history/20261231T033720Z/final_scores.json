@@ -1,0 +1,40 @@
+{
+  "source": "ESPN_SCOREBOARD.final_only",
+  "as_of_utc": "2026-12-31T03:37:20.243222+00:00",
+  "as_of_et": "2026-12-30T22:37:20.243222-05:00",
+  "as_of_kst": "2026-12-31T12:37:20.243222+09:00",
+  "rows": [
+    {
+      "event_id": "401910207",
+      "start_utc": "2026-12-29T00:30Z",
+      "home": "TOR",
+      "away": "NO",
+      "home_score": "108",
+      "away_score": "95"
+    },
+    {
+      "event_id": "401910208",
+      "start_utc": "2026-12-29T01:00Z",
+      "home": "BOS",
+      "away": "CLE",
+      "home_score": "134",
+      "away_score": "120"
+    },
+    {
+      "event_id": "401910209",
+      "start_utc": "2026-12-29T02:00Z",
+      "home": "PHX",
+      "away": "GS",
+      "home_score": "110",
+      "away_score": "107"
+    },
+    {
+      "event_id": "401910210",
+      "start_utc": "2026-12-29T03:30Z",
+      "home": "DEN",
+      "away": "MIN",
+      "home_score": "101",
+      "away_score": "113"
+    }
+  ]
+}
