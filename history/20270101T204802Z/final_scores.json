@@ -1,0 +1,56 @@
+{
+  "source": "ESPN_SCOREBOARD.final_only",
+  "as_of_utc": "2027-01-01T20:48:02.495215+00:00",
+  "as_of_et": "2027-01-01T15:48:02.495215-05:00",
+  "as_of_kst": "2027-01-02T05:48:02.495215+09:00",
+  "rows": [
+    {
+      "event_id": "401910220",
+      "start_utc": "2026-12-31T00:00Z",
+      "home": "DET",
+      "away": "NO",
+      "home_score": "115",
+      "away_score": "97"
+    },
+    {
+      "event_id": "401910221",
+      "start_utc": "2026-12-31T00:30Z",
+      "home": "TOR",
+      "away": "WSH",
+      "home_score": "113",
+      "away_score": "100"
+    },
+    {
+      "event_id": "401910222",
+      "start_utc": "2026-12-31T01:00Z",
+      "home": "CHI",
+      "away": "BOS",
+      "home_score": "100",
+      "away_score": "115"
+    },
+    {
+      "event_id": "401910223",
+      "start_utc": "2026-12-31T02:00Z",
+      "home": "PHX",
+      "away": "PHI",
+      "home_score": "123",
+      "away_score": "117"
+    },
+    {
+      "event_id": "401910224",
+      "start_utc": "2026-12-31T02:00Z",
+      "home": "UTAH",
+      "away": "NY",
+      "home_score": "111",
+      "away_score": "115"
+    },
+    {
+      "event_id": "401910225",
+      "start_utc": "2026-12-31T03:00Z",
+      "home": "GS",
+      "away": "HOU",
+      "home_score": "106",
+      "away_score": "105"
+    }
+  ]
+}
