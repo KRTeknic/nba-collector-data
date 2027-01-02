@@ -39,7 +39,7 @@
             "full",
             "dark"
           ],
-          "lastUpdated": "2027-01-01T16:01Z"
+          "lastUpdated": "2027-01-01T07:08Z"
         }
       ],
       "calendarType": "day",
@@ -2528,6 +2528,225 @@
               "region": "us"
             }
           ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— RJ Barrett scored a season-high 35 points, Jamal Shead had 17 points and 10 assists and the Toronto Raptors beat the short-handed Washington Wizards 113-100 on Wednesday night.",
+              "shortLinkText": "RJ Barrett scores season-high 35 points as Raptors beat short-handed Wizards 113-100",
+              "video": [
+                {
+                  "id": 50926153,
+                  "source": "espn",
+                  "headline": "Washington Wizards vs. Toronto Raptors: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.jpg",
+                  "duration": 68,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NBA",
+                    "program": "NBA TV",
+                    "sportName": "basketball",
+                    "trackingId": "dm_20261231_NBA_washington_wizards_vs_toronto_raptors_game_highlights",
+                    "trackingName": "NBA_One-Play (Washington Wizards vs. Toronto Raptors: Game Highlights) 2026/12/31 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "geoRestrictions": {
+                    "countries": [
+                      "PR",
+                      "HN",
+                      "PY",
+                      "HT",
+                      "IE",
+                      "AG",
+                      "ZA",
+                      "AI",
+                      "AM",
+                      "AO",
+                      "AR",
+                      "AS",
+                      "ZM",
+                      "RE",
+                      "AU",
+                      "AW",
+                      "ZW",
+                      "BB",
+                      "JM",
+                      "BF",
+                      "RW",
+                      "BI",
+                      "BJ",
+                      "BM",
+                      "BO",
+                      "BQ",
+                      "SC",
+                      "BR",
+                      "BS",
+                      "BW",
+                      "BZ",
+                      "SL",
+                      "KE",
+                      "SN",
+                      "SR",
+                      "SS",
+                      "CD",
+                      "ST",
+                      "KM",
+                      "SV",
+                      "CF",
+                      "KN",
+                      "CG",
+                      "SX",
+                      "CI",
+                      "SZ",
+                      "CL",
+                      "CM",
+                      "CO",
+                      "KY",
+                      "CR",
+                      "TC",
+                      "CU",
+                      "CV",
+                      "TG",
+                      "LC",
+                      "TT",
+                      "LR",
+                      "TZ",
+                      "LS",
+                      "DO",
+                      "UG",
+                      "UK",
+                      "UM",
+                      "MF",
+                      "MG",
+                      "EC",
+                      "US",
+                      "ML",
+                      "MP",
+                      "UY",
+                      "MQ",
+                      "MS",
+                      "MU",
+                      "MW",
+                      "MX",
+                      "ER",
+                      "VC",
+                      "MZ",
+                      "ET",
+                      "VE",
+                      "VG",
+                      "VI",
+                      "NA",
+                      "NE",
+                      "NG",
+                      "NI",
+                      "NZ",
+                      "GA",
+                      "GB",
+                      "GD",
+                      "GF",
+                      "GH",
+                      "GM",
+                      "GN",
+                      "GP",
+                      "GQ",
+                      "GT",
+                      "GU",
+                      "GW",
+                      "PA",
+                      "GY",
+                      "PE",
+                      "PH"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/69889e54-a1c0-4885-adee-146dd3fa15ea"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50926153"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/69889e54-a1c0-4885-adee-146dd3fa15ea/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50926153/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50926153"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/69889e54-a1c0-4885-adee-146dd3fa15ea/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50926153/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/69889e54-a1c0-4885-adee-146dd3fa15ea/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50926153/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/69889e54-a1c0-4885-adee-146dd3fa15ea/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50926153&videoDSI=2719ce4291107"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50926153/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50926153/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=2719ce4291107"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
           "highlights": [
             {
               "id": 50926153,
@@ -2753,225 +2972,6 @@
                 "trackingId": "dm_20261231_NBA_washington_wizards_vs_toronto_raptors_game_highlights",
                 "trackingName": "NBA_One-Play (Washington Wizards vs. Toronto Raptors: Game Highlights) 2026/12/31 ESHEET"
               }
-            }
-          ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— RJ Barrett scored a season-high 35 points, Jamal Shead had 17 points and 10 assists and the Toronto Raptors beat the short-handed Washington Wizards 113-100 on Wednesday night.",
-              "shortLinkText": "RJ Barrett scores season-high 35 points as Raptors beat short-handed Wizards 113-100",
-              "video": [
-                {
-                  "id": 50926153,
-                  "source": "espn",
-                  "headline": "Washington Wizards vs. Toronto Raptors: Game Highlights",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.jpg",
-                  "duration": 68,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NBA",
-                    "program": "NBA TV",
-                    "sportName": "basketball",
-                    "trackingId": "dm_20261231_NBA_washington_wizards_vs_toronto_raptors_game_highlights",
-                    "trackingName": "NBA_One-Play (Washington Wizards vs. Toronto Raptors: Game Highlights) 2026/12/31 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "geoRestrictions": {
-                    "countries": [
-                      "PR",
-                      "HN",
-                      "PY",
-                      "HT",
-                      "IE",
-                      "AG",
-                      "ZA",
-                      "AI",
-                      "AM",
-                      "AO",
-                      "AR",
-                      "AS",
-                      "ZM",
-                      "RE",
-                      "AU",
-                      "AW",
-                      "ZW",
-                      "BB",
-                      "JM",
-                      "BF",
-                      "RW",
-                      "BI",
-                      "BJ",
-                      "BM",
-                      "BO",
-                      "BQ",
-                      "SC",
-                      "BR",
-                      "BS",
-                      "BW",
-                      "BZ",
-                      "SL",
-                      "KE",
-                      "SN",
-                      "SR",
-                      "SS",
-                      "CD",
-                      "ST",
-                      "KM",
-                      "SV",
-                      "CF",
-                      "KN",
-                      "CG",
-                      "SX",
-                      "CI",
-                      "SZ",
-                      "CL",
-                      "CM",
-                      "CO",
-                      "KY",
-                      "CR",
-                      "TC",
-                      "CU",
-                      "CV",
-                      "TG",
-                      "LC",
-                      "TT",
-                      "LR",
-                      "TZ",
-                      "LS",
-                      "DO",
-                      "UG",
-                      "UK",
-                      "UM",
-                      "MF",
-                      "MG",
-                      "EC",
-                      "US",
-                      "ML",
-                      "MP",
-                      "UY",
-                      "MQ",
-                      "MS",
-                      "MU",
-                      "MW",
-                      "MX",
-                      "ER",
-                      "VC",
-                      "MZ",
-                      "ET",
-                      "VE",
-                      "VG",
-                      "VI",
-                      "NA",
-                      "NE",
-                      "NG",
-                      "NI",
-                      "NZ",
-                      "GA",
-                      "GB",
-                      "GD",
-                      "GF",
-                      "GH",
-                      "GM",
-                      "GN",
-                      "GP",
-                      "GQ",
-                      "GT",
-                      "GU",
-                      "GW",
-                      "PA",
-                      "GY",
-                      "PE",
-                      "PH"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/69889e54-a1c0-4885-adee-146dd3fa15ea"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50926153"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/69889e54-a1c0-4885-adee-146dd3fa15ea/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50926153/game-highlights",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50926153"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/69889e54-a1c0-4885-adee-146dd3fa15ea/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50926153/game-highlights"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/69889e54-a1c0-4885-adee-146dd3fa15ea/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50926153/game-highlights"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/69889e54-a1c0-4885-adee-146dd3fa15ea/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/ea9087d5-e936-43aa-9f64-03de198905e4/ea9087d5-e936-43aa-9f64-03de198905e4.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50926153&videoDSI=2719ce4291107"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50926153/game-highlights",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50926153/game-highlights",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=2719ce4291107"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
             }
           ]
         }
@@ -3909,225 +3909,6 @@
           "startDate": "2026-12-31T01:00Z",
           "broadcast": "",
           "geoBroadcasts": [],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— Payton Pritchard scored 27 points off the bench, Paul George added 25, and the Boston Celtics held off the Chicago Bulls 115-100 on Wednesday for their 13th straight regular-season win.",
-              "shortLinkText": "Pritchard, George and Tatum lead Celtics to 13th straight win, 115-100 over Bulls",
-              "video": [
-                {
-                  "id": 50926295,
-                  "source": "espn",
-                  "headline": "Boston Celtics vs. Chicago Bulls: Game Highlights",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.jpg",
-                  "duration": 72,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NBA",
-                    "program": "NBA",
-                    "sportName": "basketball",
-                    "trackingId": "dm_20261231_NBA_boston_celtics_vs_chicago_bulls_game_highlights",
-                    "trackingName": "NBA_One-Play (Boston Celtics vs. Chicago Bulls: Game Highlights) 2026/12/31 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "geoRestrictions": {
-                    "countries": [
-                      "PR",
-                      "HN",
-                      "PY",
-                      "HT",
-                      "IE",
-                      "AG",
-                      "ZA",
-                      "AI",
-                      "AM",
-                      "AO",
-                      "AR",
-                      "AS",
-                      "ZM",
-                      "RE",
-                      "AU",
-                      "AW",
-                      "ZW",
-                      "BB",
-                      "JM",
-                      "BF",
-                      "RW",
-                      "BI",
-                      "BJ",
-                      "BM",
-                      "BO",
-                      "BQ",
-                      "SC",
-                      "BR",
-                      "BS",
-                      "BW",
-                      "BZ",
-                      "SL",
-                      "KE",
-                      "SN",
-                      "SR",
-                      "SS",
-                      "ST",
-                      "CD",
-                      "KM",
-                      "SV",
-                      "KN",
-                      "CF",
-                      "CG",
-                      "SX",
-                      "CI",
-                      "SZ",
-                      "CL",
-                      "CM",
-                      "CO",
-                      "KY",
-                      "TC",
-                      "CR",
-                      "CU",
-                      "TG",
-                      "CV",
-                      "LC",
-                      "TT",
-                      "LR",
-                      "TZ",
-                      "LS",
-                      "DO",
-                      "UG",
-                      "UK",
-                      "UM",
-                      "MF",
-                      "MG",
-                      "US",
-                      "EC",
-                      "ML",
-                      "MP",
-                      "UY",
-                      "MQ",
-                      "MS",
-                      "MU",
-                      "MW",
-                      "MX",
-                      "VC",
-                      "MZ",
-                      "ER",
-                      "ET",
-                      "VE",
-                      "VG",
-                      "NA",
-                      "VI",
-                      "NE",
-                      "NG",
-                      "NI",
-                      "NZ",
-                      "GA",
-                      "GB",
-                      "GD",
-                      "GF",
-                      "GH",
-                      "GM",
-                      "GN",
-                      "GP",
-                      "GQ",
-                      "GT",
-                      "GU",
-                      "GW",
-                      "PA",
-                      "GY",
-                      "PE",
-                      "PH"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/46309ceb-c795-43eb-9285-9b01b9d7d7c8"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50926295"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/46309ceb-c795-43eb-9285-9b01b9d7d7c8/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50926295/game-highlights",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50926295"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/46309ceb-c795-43eb-9285-9b01b9d7d7c8/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50926295/game-highlights"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/46309ceb-c795-43eb-9285-9b01b9d7d7c8/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50926295/game-highlights"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/46309ceb-c795-43eb-9285-9b01b9d7d7c8/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50926295&videoDSI=71bb83889bd4d"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50926295/game-highlights",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50926295/game-highlights",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=71bb83889bd4d"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ],
           "highlights": [
             {
               "id": 50926295,
@@ -4353,6 +4134,225 @@
                 "trackingId": "dm_20261231_NBA_boston_celtics_vs_chicago_bulls_game_highlights",
                 "trackingName": "NBA_One-Play (Boston Celtics vs. Chicago Bulls: Game Highlights) 2026/12/31 ESHEET"
               }
+            }
+          ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— Payton Pritchard scored 27 points off the bench, Paul George added 25, and the Boston Celtics held off the Chicago Bulls 115-100 on Wednesday for their 13th straight regular-season win.",
+              "shortLinkText": "Pritchard, George and Tatum lead Celtics to 13th straight win, 115-100 over Bulls",
+              "video": [
+                {
+                  "id": 50926295,
+                  "source": "espn",
+                  "headline": "Boston Celtics vs. Chicago Bulls: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.jpg",
+                  "duration": 72,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NBA",
+                    "program": "NBA",
+                    "sportName": "basketball",
+                    "trackingId": "dm_20261231_NBA_boston_celtics_vs_chicago_bulls_game_highlights",
+                    "trackingName": "NBA_One-Play (Boston Celtics vs. Chicago Bulls: Game Highlights) 2026/12/31 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "geoRestrictions": {
+                    "countries": [
+                      "PR",
+                      "HN",
+                      "PY",
+                      "HT",
+                      "IE",
+                      "AG",
+                      "ZA",
+                      "AI",
+                      "AM",
+                      "AO",
+                      "AR",
+                      "AS",
+                      "ZM",
+                      "RE",
+                      "AU",
+                      "AW",
+                      "ZW",
+                      "BB",
+                      "JM",
+                      "BF",
+                      "RW",
+                      "BI",
+                      "BJ",
+                      "BM",
+                      "BO",
+                      "BQ",
+                      "SC",
+                      "BR",
+                      "BS",
+                      "BW",
+                      "BZ",
+                      "SL",
+                      "KE",
+                      "SN",
+                      "SR",
+                      "SS",
+                      "ST",
+                      "CD",
+                      "KM",
+                      "SV",
+                      "KN",
+                      "CF",
+                      "CG",
+                      "SX",
+                      "CI",
+                      "SZ",
+                      "CL",
+                      "CM",
+                      "CO",
+                      "KY",
+                      "TC",
+                      "CR",
+                      "CU",
+                      "TG",
+                      "CV",
+                      "LC",
+                      "TT",
+                      "LR",
+                      "TZ",
+                      "LS",
+                      "DO",
+                      "UG",
+                      "UK",
+                      "UM",
+                      "MF",
+                      "MG",
+                      "US",
+                      "EC",
+                      "ML",
+                      "MP",
+                      "UY",
+                      "MQ",
+                      "MS",
+                      "MU",
+                      "MW",
+                      "MX",
+                      "VC",
+                      "MZ",
+                      "ER",
+                      "ET",
+                      "VE",
+                      "VG",
+                      "NA",
+                      "VI",
+                      "NE",
+                      "NG",
+                      "NI",
+                      "NZ",
+                      "GA",
+                      "GB",
+                      "GD",
+                      "GF",
+                      "GH",
+                      "GM",
+                      "GN",
+                      "GP",
+                      "GQ",
+                      "GT",
+                      "GU",
+                      "GW",
+                      "PA",
+                      "GY",
+                      "PE",
+                      "PH"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/46309ceb-c795-43eb-9285-9b01b9d7d7c8"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50926295"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/46309ceb-c795-43eb-9285-9b01b9d7d7c8/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50926295/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50926295"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/46309ceb-c795-43eb-9285-9b01b9d7d7c8/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50926295/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/46309ceb-c795-43eb-9285-9b01b9d7d7c8/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50926295/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/46309ceb-c795-43eb-9285-9b01b9d7d7c8/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/e9a7d217-dee6-4853-a72a-056ef5a5eb15/e9a7d217-dee6-4853-a72a-056ef5a5eb15.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50926295&videoDSI=71bb83889bd4d"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50926295/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50926295/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=71bb83889bd4d"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
             }
           ]
         }
@@ -6747,225 +6747,6 @@
               "region": "us"
             }
           ],
-          "headlines": [
-            {
-              "type": "Recap",
-              "description": "— Karl-Anthony Towns had 20 points, 14 rebounds, and eight assists to help the New York Knicks rally for a 115-111 victory over the Utah Jazz on Wednesday night.",
-              "shortLinkText": "Knicks rally past Jazz for 115-111 victory; Brown ejected in third",
-              "video": [
-                {
-                  "id": 50927135,
-                  "source": "espn",
-                  "headline": "New York Knicks vs. Utah Jazz: Game Highlights",
-                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.jpg",
-                  "duration": 74,
-                  "tracking": {
-                    "coverageType": "Final Game Highlight",
-                    "leagueName": "NBA",
-                    "program": "NBA",
-                    "sportName": "basketball",
-                    "trackingId": "dm_20261231_NBA_new_york_knicks_vs_utah_jazz_game_highlights",
-                    "trackingName": "NBA_One-Play (New York Knicks vs. Utah Jazz: Game Highlights) 2026/12/31 ESHEET"
-                  },
-                  "deviceRestrictions": {
-                    "devices": [
-                      "settop",
-                      "tablet",
-                      "handset",
-                      "ipad",
-                      "desktop"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "geoRestrictions": {
-                    "countries": [
-                      "PR",
-                      "HN",
-                      "PY",
-                      "HT",
-                      "IE",
-                      "AG",
-                      "ZA",
-                      "AI",
-                      "AM",
-                      "AO",
-                      "AR",
-                      "AS",
-                      "ZM",
-                      "RE",
-                      "AU",
-                      "AW",
-                      "ZW",
-                      "BB",
-                      "JM",
-                      "BF",
-                      "RW",
-                      "BI",
-                      "BJ",
-                      "BM",
-                      "BO",
-                      "BQ",
-                      "SC",
-                      "BR",
-                      "BS",
-                      "BW",
-                      "BZ",
-                      "SL",
-                      "KE",
-                      "SN",
-                      "SR",
-                      "SS",
-                      "ST",
-                      "CD",
-                      "KM",
-                      "SV",
-                      "KN",
-                      "CF",
-                      "CG",
-                      "SX",
-                      "CI",
-                      "SZ",
-                      "CL",
-                      "CM",
-                      "CO",
-                      "KY",
-                      "TC",
-                      "CR",
-                      "CU",
-                      "TG",
-                      "CV",
-                      "LC",
-                      "TT",
-                      "LR",
-                      "TZ",
-                      "LS",
-                      "DO",
-                      "UG",
-                      "UK",
-                      "UM",
-                      "MF",
-                      "MG",
-                      "US",
-                      "EC",
-                      "ML",
-                      "MP",
-                      "UY",
-                      "MQ",
-                      "MS",
-                      "MU",
-                      "MW",
-                      "MX",
-                      "VC",
-                      "MZ",
-                      "ER",
-                      "ET",
-                      "VE",
-                      "VG",
-                      "NA",
-                      "VI",
-                      "NE",
-                      "NG",
-                      "NI",
-                      "NZ",
-                      "GA",
-                      "GB",
-                      "GD",
-                      "GF",
-                      "GH",
-                      "GM",
-                      "GN",
-                      "GP",
-                      "GQ",
-                      "GT",
-                      "GU",
-                      "GW",
-                      "PA",
-                      "GY",
-                      "PE",
-                      "PH"
-                    ],
-                    "type": "whitelist"
-                  },
-                  "links": {
-                    "api": {
-                      "artwork": {
-                        "href": "https://artwork.api.espn.com/artwork/collections/media/32257ab4-c203-46a2-b529-bd1af6200dd9"
-                      },
-                      "self": {
-                        "href": "https://content.core.api.espn.com/v1/video/clips/50927135"
-                      }
-                    },
-                    "mobile": {
-                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/32257ab4-c203-46a2-b529-bd1af6200dd9/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50927135/game-highlights",
-                      "alert": {
-                        "href": "https://m.espn.com/general/video/videoAlert?vid=50927135"
-                      },
-                      "progressiveDownload": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/32257ab4-c203-46a2-b529-bd1af6200dd9/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50927135/game-highlights"
-                      },
-                      "source": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.mp4"
-                      },
-                      "streaming": {
-                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/32257ab4-c203-46a2-b529-bd1af6200dd9/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50927135/game-highlights"
-                      }
-                    },
-                    "source": {
-                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.mp4",
-                      "HD": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.mp4"
-                      },
-                      "HLS": {
-                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8",
-                        "9x16": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8"
-                        },
-                        "HD": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8"
-                        },
-                        "cmaf": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8",
-                          "9x16": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8"
-                          },
-                          "cmb": {
-                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8"
-                          }
-                        },
-                        "cmb": {
-                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8"
-                        },
-                        "shield": {
-                          "href": "https://watch.auth.api.espn.com/video/auth/media/32257ab4-c203-46a2-b529-bd1af6200dd9/asset"
-                        }
-                      },
-                      "flash": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.mp4"
-                      },
-                      "full": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.mp4"
-                      },
-                      "mezzanine": {
-                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.mp4"
-                      }
-                    },
-                    "sportscenter": {
-                      "href": "sportscenter://x-callback-url/showVideo?videoID=50927135&videoDSI=b622bf38bc8dc"
-                    },
-                    "web": {
-                      "href": "https://www.espn.com/video/clip/_/id/50927135/game-highlights",
-                      "self": {
-                        "href": "https://www.espn.com/video/clip/_/id/50927135/game-highlights",
-                        "dsi": {
-                          "href": "https://www.espn.com/video/clip?id=b622bf38bc8dc"
-                        }
-                      }
-                    }
-                  }
-                }
-              ]
-            }
-          ],
           "highlights": [
             {
               "id": 50927135,
@@ -7191,6 +6972,225 @@
                 "trackingId": "dm_20261231_NBA_new_york_knicks_vs_utah_jazz_game_highlights",
                 "trackingName": "NBA_One-Play (New York Knicks vs. Utah Jazz: Game Highlights) 2026/12/31 ESHEET"
               }
+            }
+          ],
+          "headlines": [
+            {
+              "type": "Recap",
+              "description": "— Karl-Anthony Towns had 20 points, 14 rebounds, and eight assists to help the New York Knicks rally for a 115-111 victory over the Utah Jazz on Wednesday night.",
+              "shortLinkText": "Knicks rally past Jazz for 115-111 victory; Brown ejected in third",
+              "video": [
+                {
+                  "id": 50927135,
+                  "source": "espn",
+                  "headline": "New York Knicks vs. Utah Jazz: Game Highlights",
+                  "thumbnail": "https://espnmedia-cdn.akamaized.net/espn/media/common/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.jpg",
+                  "duration": 74,
+                  "tracking": {
+                    "coverageType": "Final Game Highlight",
+                    "leagueName": "NBA",
+                    "program": "NBA",
+                    "sportName": "basketball",
+                    "trackingId": "dm_20261231_NBA_new_york_knicks_vs_utah_jazz_game_highlights",
+                    "trackingName": "NBA_One-Play (New York Knicks vs. Utah Jazz: Game Highlights) 2026/12/31 ESHEET"
+                  },
+                  "deviceRestrictions": {
+                    "devices": [
+                      "settop",
+                      "tablet",
+                      "handset",
+                      "ipad",
+                      "desktop"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "geoRestrictions": {
+                    "countries": [
+                      "PR",
+                      "HN",
+                      "PY",
+                      "HT",
+                      "IE",
+                      "AG",
+                      "ZA",
+                      "AI",
+                      "AM",
+                      "AO",
+                      "AR",
+                      "AS",
+                      "ZM",
+                      "RE",
+                      "AU",
+                      "AW",
+                      "ZW",
+                      "BB",
+                      "JM",
+                      "BF",
+                      "RW",
+                      "BI",
+                      "BJ",
+                      "BM",
+                      "BO",
+                      "BQ",
+                      "SC",
+                      "BR",
+                      "BS",
+                      "BW",
+                      "BZ",
+                      "SL",
+                      "KE",
+                      "SN",
+                      "SR",
+                      "SS",
+                      "ST",
+                      "CD",
+                      "KM",
+                      "SV",
+                      "KN",
+                      "CF",
+                      "CG",
+                      "SX",
+                      "CI",
+                      "SZ",
+                      "CL",
+                      "CM",
+                      "CO",
+                      "KY",
+                      "TC",
+                      "CR",
+                      "CU",
+                      "TG",
+                      "CV",
+                      "LC",
+                      "TT",
+                      "LR",
+                      "TZ",
+                      "LS",
+                      "DO",
+                      "UG",
+                      "UK",
+                      "UM",
+                      "MF",
+                      "MG",
+                      "US",
+                      "EC",
+                      "ML",
+                      "MP",
+                      "UY",
+                      "MQ",
+                      "MS",
+                      "MU",
+                      "MW",
+                      "MX",
+                      "VC",
+                      "MZ",
+                      "ER",
+                      "ET",
+                      "VE",
+                      "VG",
+                      "NA",
+                      "VI",
+                      "NE",
+                      "NG",
+                      "NI",
+                      "NZ",
+                      "GA",
+                      "GB",
+                      "GD",
+                      "GF",
+                      "GH",
+                      "GM",
+                      "GN",
+                      "GP",
+                      "GQ",
+                      "GT",
+                      "GU",
+                      "GW",
+                      "PA",
+                      "GY",
+                      "PE",
+                      "PH"
+                    ],
+                    "type": "whitelist"
+                  },
+                  "links": {
+                    "api": {
+                      "artwork": {
+                        "href": "https://artwork.api.espn.com/artwork/collections/media/32257ab4-c203-46a2-b529-bd1af6200dd9"
+                      },
+                      "self": {
+                        "href": "https://content.core.api.espn.com/v1/video/clips/50927135"
+                      }
+                    },
+                    "mobile": {
+                      "href": "https://watch.auth.api.espn.com/video/auth/brightcove/32257ab4-c203-46a2-b529-bd1af6200dd9/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50927135/game-highlights",
+                      "alert": {
+                        "href": "https://m.espn.com/general/video/videoAlert?vid=50927135"
+                      },
+                      "progressiveDownload": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/32257ab4-c203-46a2-b529-bd1af6200dd9/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50927135/game-highlights"
+                      },
+                      "source": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.mp4"
+                      },
+                      "streaming": {
+                        "href": "https://watch.auth.api.espn.com/video/auth/brightcove/32257ab4-c203-46a2-b529-bd1af6200dd9/asset?UMADPARAMreferer=https://www.espn.com/video/clip/_/id/50927135/game-highlights"
+                      }
+                    },
+                    "source": {
+                      "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.mp4",
+                      "HD": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.mp4"
+                      },
+                      "HLS": {
+                        "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8",
+                        "9x16": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8"
+                        },
+                        "HD": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8"
+                        },
+                        "cmaf": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8",
+                          "9x16": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/9x16/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8"
+                          },
+                          "cmb": {
+                            "href": "https://cmp-espn.media.dssott.com/opp/cmaf/espn/cmb/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8"
+                          }
+                        },
+                        "cmb": {
+                          "href": "https://cmp-espn.media.dssott.com/opp/hls/espn/cmb/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/playlist.m3u8"
+                        },
+                        "shield": {
+                          "href": "https://watch.auth.api.espn.com/video/auth/media/32257ab4-c203-46a2-b529-bd1af6200dd9/asset"
+                        }
+                      },
+                      "flash": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.mp4"
+                      },
+                      "full": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.mp4"
+                      },
+                      "mezzanine": {
+                        "href": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1231/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f/afc4746e-52cb-4ff4-aa3a-0f66c6a8fe2f.mp4"
+                      }
+                    },
+                    "sportscenter": {
+                      "href": "sportscenter://x-callback-url/showVideo?videoID=50927135&videoDSI=b622bf38bc8dc"
+                    },
+                    "web": {
+                      "href": "https://www.espn.com/video/clip/_/id/50927135/game-highlights",
+                      "self": {
+                        "href": "https://www.espn.com/video/clip/_/id/50927135/game-highlights",
+                        "dsi": {
+                          "href": "https://www.espn.com/video/clip?id=b622bf38bc8dc"
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
             }
           ]
         }

@@ -1,0 +1,50 @@
+{
+  "source": "official.nba.com/referee-assignments",
+  "as_of_utc": "2027-01-02T03:18:45.140523+00:00",
+  "as_of_et": "2027-01-01T22:18:45.140523-05:00",
+  "as_of_kst": "2027-01-02T12:18:45.140523+09:00",
+  "rows": [
+    {
+      "game": "San Antonio @ Washington",
+      "crew_chief": "Ray Acosta (#54)",
+      "referee": "Jason Goldenberg (#35)",
+      "umpire": "Tyler Ricks (#95)",
+      "alternate": ""
+    },
+    {
+      "game": "Orlando @ Detroit",
+      "crew_chief": "Gediminas Petraitis (#50)",
+      "referee": "Natalie Sago (#9)",
+      "umpire": "Phenizee Ransom (#70)",
+      "alternate": ""
+    },
+    {
+      "game": "LA Clippers @ Toronto",
+      "crew_chief": "Karl Lane (#77)",
+      "referee": "Tre Maddox (#23)",
+      "umpire": "Simone Jelks (#81)",
+      "alternate": ""
+    },
+    {
+      "game": "Philadelphia @ Milwaukee",
+      "crew_chief": "Marc Davis (#8)",
+      "referee": "Jonathan Sterling (#17)",
+      "umpire": "Biniam Maru (#94)",
+      "alternate": ""
+    },
+    {
+      "game": "Dallas @ Houston",
+      "crew_chief": "James Williams (#60)",
+      "referee": "Nate Green (#41)",
+      "umpire": "Ashley Moyer-Gleich (#13)",
+      "alternate": ""
+    },
+    {
+      "game": "Boston @ Utah",
+      "crew_chief": "John Goble (#10)",
+      "referee": "John Butler (#30)",
+      "umpire": "JD Ralls (#80)",
+      "alternate": ""
+    }
+  ]
+}
